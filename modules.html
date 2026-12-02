@@ -1,0 +1,571 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Outfit:wght@400;500;600;700&display=swap">
+<title>Coeck – Modules en opties</title>
+<style>
+[hidden]{display:none!important}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#f2f4f1;color:#2b2f2c;font-family:'DM Sans','Helvetica Neue',Arial,sans-serif;font-size:16px;line-height:26px}
+h1,h2,h3,.h2,.h3,.disp{font-family:'Outfit','Helvetica Neue',Arial,sans-serif}
+a{color:#00573c}
+img{display:block}
+.img{display:block;width:100%;height:100%;object-fit:cover}
+.layout{display:flex;align-items:flex-start;max-width:1520px;margin:0 auto}
+.side{position:sticky;top:0;flex:0 0 260px;height:100vh;overflow:auto;padding:32px 24px;border-right:1px solid #d6dbd7;background:#f2f4f1}
+.side a{display:flex;gap:10px;align-items:baseline;color:#2b2f2c;text-decoration:none;font-size:15px;line-height:22px;padding:6px 0}
+.side a:hover{color:#00573c}
+.side .n{flex:0 0 22px;font-weight:700;font-size:12px;letter-spacing:1px;color:#757a76}
+.side .grp{margin:24px 0 6px;font-weight:700;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#00573c}
+main{flex:1 1 auto;min-width:0;padding:48px clamp(16px,4vw,56px) 120px}
+.intro{max-width:880px;display:flex;flex-direction:column;gap:16px;padding-bottom:40px}
+.label{font-weight:700;font-size:13px;line-height:20px;letter-spacing:1px;text-transform:uppercase;margin:0;color:#00573c}
+h1{margin:0;color:#00573c;font-weight:700;font-size:clamp(40px,4.4vw,60px);line-height:1.05}
+.lead{margin:0;font-size:19px;line-height:30px;color:#2b2f2c}
+.mod{background:#fff;margin-top:24px;scroll-margin-top:24px;border-radius:20px;overflow:hidden}
+.mod-head{display:flex;flex-wrap:wrap;gap:16px 40px;padding:32px 32px 24px;border-bottom:1px solid #e8ebe8}
+.mod-title{flex:1 1 320px;display:flex;flex-direction:column;gap:8px}
+.mod-title h2{margin:0;color:#00573c;font-weight:700;font-size:32px;line-height:38px;display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.mod-title p{margin:0;max-width:620px}
+.badge{display:inline-flex;align-items:center;min-height:26px;padding:0 12px;border-radius:999px;font-family:'DM Sans',sans-serif;font-weight:700;font-size:12px;letter-spacing:.5px;text-transform:uppercase}
+.b-ok{background:#e5f4ec;color:#004530}.b-ext{background:#f5ecd3;color:#64441f}.b-new{background:#dde9f2;color:#0f4469}
+.opts{flex:1 1 360px;display:flex;flex-direction:column;gap:10px}
+.opt{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:baseline}
+.opt b{flex:0 0 140px;font-weight:700;font-size:14px;color:#00573c}
+.chip{display:inline-flex;align-items:center;min-height:28px;padding:0 12px;border-radius:999px;background:#f2f4f1;font-size:14px;color:#2b2f2c}
+.chip.new{background:#dde9f2;color:#0f4469}
+.ex{padding:28px 32px 32px;display:flex;flex-direction:column;gap:12px}
+.ex + .ex{border-top:1px solid #e8ebe8}
+.ex-label{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:baseline;font-size:14px;line-height:22px;color:#5a605c}
+.ex-label b{color:#2b2f2c;font-weight:700}
+.frame{background:#fff;border:1px solid #e8ebe8;border-radius:16px;overflow:hidden;position:relative}
+.frame.grey{background:#f2f4f1;border-color:#f2f4f1}
+.frame.green{background:#00573c;border-color:#00573c;color:#fff}
+.pad{padding:clamp(20px,3vw,40px)}
+.h2{margin:0;color:#00573c;font-weight:700;font-size:clamp(26px,2.6vw,35px);line-height:1.15}
+.h3{margin:0;color:#00573c;font-weight:600;font-size:20px;line-height:26px}
+.p{margin:0;font-size:16px;line-height:26px;color:#2b2f2c}
+.split{display:flex;flex-wrap:wrap;gap:24px clamp(24px,4vw,48px)}
+.split > *{flex:1 1 300px;min-width:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 24px;border-radius:999px;font-family:inherit;font-weight:700;font-size:15px;line-height:20px;text-align:center;text-decoration:none;border:2px solid #00573c;cursor:pointer;transition:background-color .2s}
+.btn-primary{background:#00573c;color:#fff}.btn-primary:hover{background:#004530;border-color:#004530}
+.btn-outline{background:transparent;color:#00573c}.btn-outline:hover{background:#00573c;color:#fff}
+.btn-white{background:#fff;border-color:#fff;color:#00573c}.btn-white:hover{background:#e5f4ec;border-color:#e5f4ec}
+.btn-gw{background:transparent;border-color:#fff;color:#fff}.btn-gw:hover{background:#fff;color:#00573c}
+.btn-group{display:flex;flex-wrap:nowrap;gap:12px}.btn-group .btn{flex:0 1 auto;min-width:0}
+.benefit{display:flex;gap:14px;align-items:flex-start;background:#f2f4f1;border-radius:16px;padding:16px 18px}
+.benefit b{display:block;font-family:'Outfit',sans-serif;font-weight:600;color:#00573c;font-size:17px;line-height:22px}
+.benefit span{display:block;font-size:14px;line-height:21px}
+.ico{flex:0 0 34px;height:34px;border-radius:999px;background:#e5f4ec;display:flex;align-items:center;justify-content:center}
+.mcard{background:#fff;border-radius:16px;padding:18px}
+.mcard h3{margin:0 0 6px;color:#00573c;font-weight:600;font-size:18px;line-height:24px}
+.mcard p{margin:0;font-size:14px;line-height:21px}
+.step{display:flex;flex-direction:column;gap:10px;background:#f2f4f1;border-radius:16px;padding:20px}
+.step .n{width:36px;height:36px;border-radius:999px;background:#00573c;color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Outfit',sans-serif;font-weight:700}
+.grid{display:grid;gap:12px}
+.tile{position:relative;overflow:hidden;background:#d6dbd7}
+.tile-bar{position:absolute;left:0;right:0;bottom:0;padding:12px 14px;background:#00573c;color:#fff}
+.tile-bar strong{display:block;font-family:'Outfit',sans-serif;font-weight:600;font-size:17px;line-height:22px}
+.tile-bar span{display:block;font-size:13px;line-height:18px;color:#e5f4ec}
+.cchip{display:flex;align-items:center;gap:12px;background:#f2f4f1;border-radius:16px;padding:16px;min-height:72px;font-family:'Outfit',sans-serif;font-weight:600;color:#00573c;font-size:16px;line-height:21px;text-decoration:none}
+.cchip:hover{background:#e5f4ec}
+.stat{background:#f2f4f1;border-radius:16px;padding:16px 16px 18px}
+.stat strong{display:block;font-family:'Outfit',sans-serif;font-weight:700;font-size:30px;line-height:34px;color:#00573c}
+.stat span{font-size:14px;line-height:21px}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:170px;grid-auto-flow:dense;gap:8px}
+.gal .tall{grid-row:span 2}.gal .wide{grid-column:span 2}
+.gt{position:relative;overflow:hidden;background:#d6dbd7;border:0;padding:0;cursor:pointer;width:100%;height:100%}
+.gt img{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.gt:hover img{transform:scale(1.04)}
+.field{display:flex;flex-direction:column;gap:6px;font-size:14px;line-height:20px;font-weight:700;color:#00573c}
+.field input{font:inherit;font-weight:400;font-size:16px;color:#2b2f2c;border:1px solid #b8bdb9;background:#fff;min-height:46px;padding:0 18px;border-radius:999px;width:100%}
+.req{color:#943f2e}
+.contact{display:flex;gap:14px;align-items:center;background:#fff;border-radius:16px;padding:14px 18px}
+.avatar{flex:0 0 56px;height:56px;border-radius:999px;border:2px solid #00573c;background:#c3e4d4}
+.swatch{display:flex;flex-direction:column;gap:6px;font-size:13px;line-height:18px}
+.swatch i{display:block;height:56px;border-radius:12px;border:1px solid #e8ebe8}
+.note{font-size:14px;line-height:22px;color:#2b2f2c;background:#fff;border-radius:16px;padding:14px 18px}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(0,26,16,.94);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:24px 16px}
+.lb img{max-width:min(1100px,100%);max-height:calc(100vh - 160px);object-fit:contain}
+.lbbtn{width:44px;height:44px;border-radius:999px;border:1px solid rgba(255,255,255,.6);background:transparent;color:#fff;cursor:pointer;font-size:18px}
+@media (max-width:1000px){.side{display:none}}
+@media (max-width:700px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}.opt b{flex-basis:100%}}
+</style>
+</head>
+<body>
+<div class="layout">
+
+<aside class="side" aria-label="Modules">
+<img src="assets/img/logo.png" alt="Coeck" style="height:32px;width:auto;margin-bottom:24px">
+<a href="index.html" style="font-size:14px;color:#5a605c">← Alle pagina's</a>
+<div class="grp">Basis</div>
+<a href="#basis"><span class="n">00</span>Kleur, type en knoppen</a>
+<div class="grp">Modules</div>
+<a href="#navigation"><span class="n">01</span>Navigation</a>
+<a href="#hero"><span class="n">02</span>Hero</a>
+<a href="#custom-image"><span class="n">03</span>Custom Image</a>
+<a href="#rich-text"><span class="n">04</span>Rich Text</a>
+<a href="#featured-list"><span class="n">05</span>Featured List</a>
+<a href="#card-grid"><span class="n">06</span>Card Grid</a>
+<a href="#gallery"><span class="n">07</span>Image gallery</a>
+<a href="#video"><span class="n">08</span>Video</a>
+<a href="#button-group"><span class="n">09</span>Button Group</a>
+<a href="#form"><span class="n">10</span>Form</a>
+<a href="#footer"><span class="n">11</span>Footer</a>
+</aside>
+
+<main>
+<section class="intro">
+<p class="label">Coeck · HubSpot-thema</p>
+<h1>Modules en opties</h1>
+<p class="lead">De landingspagina's van Coeck gebruiken dezelfde elf modules als die van Covarte. Alleen de stijl verschilt: kleuren, letters, afrondingen en knoppen komen uit de design tokens van Coeck. Per module zie je wat je in HubSpot kunt instellen en hoe dat eruitziet.</p>
+<div style="display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14px">
+<span><span class="badge b-ok">Bestaat</span> &nbsp;klaar voor gebruik</span>
+<span><span class="badge b-ext">Uitbreiding</span> &nbsp;bestaande module met nieuwe opties</span>
+<span><span class="badge b-new">Nieuw</span> &nbsp;nog te bouwen</span>
+<span><span class="chip new">blauwe chip</span> &nbsp;= nieuwe optie</span>
+</div>
+</section>
+
+<!-- 00 Basis -->
+<section class="mod" id="basis">
+<div class="mod-head">
+<div class="mod-title"><p class="label">00</p><h2>Kleur, type en knoppen</h2><p>De stijl komt uit de design tokens van Coeck. Wissel je die, dan krijgen alle modules meteen de nieuwe look.</p></div>
+</div>
+<div class="ex">
+<div class="ex-label"><b>Kleuren</b><span>Coeck-groen als hoofdkleur, groengetinte grijzen als basis.</span></div>
+<div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(120px,1fr))">
+<div class="swatch"><i style="background:#00573c"></i><b style="color:#00573c">Coeck-groen</b>Titels, knoppen</div>
+<div class="swatch"><i style="background:#004530"></i><b style="color:#00573c">Donkergroen</b>Hover</div>
+<div class="swatch"><i style="background:#1d6b52"></i><b style="color:#00573c">Zachtgroen</b>Kaart op groen</div>
+<div class="swatch"><i style="background:#e5f4ec"></i><b style="color:#00573c">Mintgroen</b>Iconen, accenten</div>
+<div class="swatch"><i style="background:#2b2f2c"></i><b style="color:#00573c">Antraciet</b>Lopende tekst</div>
+<div class="swatch"><i style="background:#f2f4f1"></i><b style="color:#00573c">Lichtgroen-grijs</b>Achtergrond</div>
+<div class="swatch"><i style="background:#ffffff"></i><b style="color:#00573c">Wit</b>Achtergrond, kaarten</div>
+</div>
+</div>
+<div class="ex">
+<div class="ex-label"><b>Typografie</b><span>Sofia Pro voor titels (hier getoond in Outfit), DM Sans voor tekst, zoals op coeck.be.</span></div>
+<div class="frame pad" style="display:flex;flex-direction:column;gap:14px">
+<div class="disp" style="color:#00573c;font-weight:700;font-size:52px;line-height:1.1">Display / H1</div>
+<div class="h2">H2 – sectietitel</div>
+<div class="disp" style="color:#2b2f2c;font-size:25px;line-height:32px">H3 – tussenkop, regular</div>
+<p class="label">H6 – label in kapitalen</p>
+<p class="p" style="max-width:560px">Lopende tekst in DM Sans, 16/24. Helder en goed leesbaar naast productfoto's.</p>
+</div>
+</div>
+<div class="ex">
+<div class="ex-label"><b>Vormen</b><span>Foto's altijd hoekig. Kaarten en formulieren afgerond. Knoppen en velden als pil.</span></div>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(160px,1fr));align-items:end">
+<figure style="margin:0;display:flex;flex-direction:column;gap:8px"><div style="aspect-ratio:4/3;overflow:hidden"><img class="img" src="assets/img/siergrind.jpg" alt=""></div><span style="font-size:13px">Foto · 0 px</span></figure>
+<figure style="margin:0;display:flex;flex-direction:column;gap:8px"><div style="aspect-ratio:4/3;background:#f2f4f1;border-radius:16px"></div><span style="font-size:13px">Kaart · 16 px</span></figure>
+<figure style="margin:0;display:flex;flex-direction:column;gap:8px"><div style="aspect-ratio:4/3;background:#f2f4f1;border-radius:20px"></div><span style="font-size:13px">Formulier · 20 px</span></figure>
+<figure style="margin:0;display:flex;flex-direction:column;gap:8px"><div style="display:flex;align-items:center;justify-content:center;aspect-ratio:4/3"><span class="btn btn-primary">Knop · pil</span></div><span style="font-size:13px">Knop en veld · pil</span></figure>
+</div>
+</div>
+</section>
+
+<!-- 01 Navigation -->
+<section class="mod" id="navigation">
+<div class="mod-head">
+<div class="mod-title"><p class="label">01</p><h2>Navigation <span class="badge b-ext">Uitbreiding</span></h2><p>Een witte balk met logo, menu en één knop. Voor een campagnepagina kan het menu weg en komt er een korte tagline in de plaats.</p></div>
+<div class="opts">
+<div class="opt"><b>Links</b><span class="chip">0–6 menulinks</span><span class="chip">ankers of pagina's</span></div>
+<div class="opt"><b>Knop</b><span class="chip">0–1 CTA</span></div>
+<div class="opt"><b>Extra</b><span class="chip new">tagline in plaats van menu</span><span class="chip new">telefoonnummer</span></div>
+<div class="opt"><b>Mobiel</b><span class="chip">menuknop + uitklapmenu</span></div>
+</div>
+</div>
+<div class="ex">
+<div class="ex-label"><b>Met menu</b><span>pagina Tuin en bestrating</span></div>
+<div class="frame" style="display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 24px;flex-wrap:wrap">
+<img src="assets/img/logo.png" alt="Coeck" style="height:34px;width:auto">
+<div style="display:flex;gap:22px;align-items:center;font-size:14px;flex-wrap:wrap"><span>Assortiment</span><span>Waarom Coeck</span><span>Realisaties</span><span class="btn btn-primary" style="min-height:40px;padding:8px 18px;font-size:14px">Download de catalogus</span></div>
+</div>
+</div>
+<div class="ex">
+<div class="ex-label"><b>Met tagline</b><span>pagina Handelaars Nederland</span></div>
+<div class="frame" style="display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 24px;flex-wrap:wrap">
+<img src="assets/img/logo.png" alt="Coeck" style="height:34px;width:auto">
+<div style="display:flex;gap:18px;align-items:center;font-size:14px;flex-wrap:wrap"><span style="color:#5a605c">Voor handelaars in Nederland</span><span class="btn btn-primary" style="min-height:40px;padding:8px 18px;font-size:14px">Ontvang jouw prijsvoorstel</span></div>
+</div>
+</div>
+</section>
+
+<!-- 02 Hero -->
+<section class="mod" id="hero">
+<div class="mod-head">
+<div class="mod-title"><p class="label">02</p><h2>Hero <span class="badge b-new">Nieuw</span></h2><p>Het eerste blok van elke landingspagina. Eén module met drie lay-outs, zodat je per pagina kiest wat past: een foto naast de tekst, een groen vlak of meteen een formulier.</p></div>
+<div class="opts">
+<div class="opt"><b>Lay-out</b><span class="chip new">tekst links, foto rechts</span><span class="chip new">groen vlak</span><span class="chip new">tekst links, formulier rechts</span></div>
+<div class="opt"><b>Inhoud</b><span class="chip new">label</span><span class="chip new">titel</span><span class="chip new">intro</span><span class="chip new">voordelen (0–4)</span><span class="chip new">Button Group</span></div>
+<div class="opt"><b>Achtergrond</b><span class="chip new">lichtgroen-grijs</span><span class="chip new">groen met B uit het logo</span></div>
+<div class="opt"><b>Rechts</b><span class="chip new">foto</span><span class="chip new">foto met kaart</span><span class="chip new">HubSpot-formulier</span><span class="chip new">niets</span></div>
+</div>
+</div>
+<div class="ex">
+<div class="ex-label"><b>A. Tekst links, foto rechts</b><span>met kaart op de foto · pagina Tuin en bestrating</span></div>
+<div class="frame grey pad split" style="align-items:center">
+<div style="display:flex;flex-direction:column;gap:16px;align-items:flex-start">
+<p class="label">Tuin en bestrating</p>
+<div class="disp" style="color:#00573c;font-weight:700;font-size:clamp(28px,3.2vw,42px);line-height:1.1">Siergrind, keramiek en mortels uit één hand</div>
+<p class="p">Een breed aanbod voor tuin en bestrating, geleverd vanuit Niel.</p>
+<div class="btn-group"><span class="btn btn-primary">Download de catalogus</span><span class="btn btn-outline">Vraag stalen aan</span></div>
+</div>
+<div style="position:relative"><div style="aspect-ratio:4/3;overflow:hidden"><img class="img" src="assets/img/hero-terras.jpg" alt="Terras met waterdoorlatende klinkers en siergrind"></div>
+<div style="position:absolute;left:16px;bottom:16px;background:#fff;border-radius:16px;padding:10px 16px"><strong class="disp" style="display:block;font-weight:700;font-size:22px;line-height:26px;color:#00573c">30+ hectare</strong><span style="font-size:13px">productie en voorraad in Niel</span></div></div>
+</div>
+</div>
+<div class="ex">
+<div class="ex-label"><b>B. Groen vlak</b><span>met de B uit het logo · met of zonder foto rechts</span></div>
+<div class="frame green" style="position:relative;overflow:hidden">
+<svg aria-hidden="true" viewBox="0 0 330 503" style="position:absolute;right:-30px;top:50%;transform:translateY(-50%);height:130%;width:auto"><g fill="#1d6b52"><rect x="0" y="0" width="101" height="503"></rect><path d="M210 0 A118 118 0 0 1 210 236 Z"></path><path d="M210 267 A118 118 0 0 1 210 503 Z"></path></g></svg>
+<div class="pad split" style="position:relative;align-items:center">
+<div style="display:flex;flex-direction:column;gap:16px;align-items:flex-start">
+<p class="label" style="color:#a0cdb8">Tuin en bestrating</p>
+<div class="disp" style="color:#fff;font-weight:700;font-size:clamp(28px,3.2vw,42px);line-height:1.1">Siergrind, keramiek en mortels uit één hand</div>
+<p class="p" style="color:#e5f4ec">Geleverd vanuit Niel, met een eigen logistiek netwerk.</p>
+<div class="btn-group"><span class="btn btn-white">Download de catalogus</span><span class="btn btn-gw">Vraag stalen aan</span></div>
+</div>
+<div><div style="aspect-ratio:4/3;overflow:hidden"><img class="img" src="assets/img/keramiek-terras.jpg" alt="Terras in keramische tegels"></div></div>
+</div>
+</div>
+</div>
+<div class="ex">
+<div class="ex-label"><b>C. Tekst links, formulier rechts</b><span>op groen · voor een catalogus- of prijsaanvraag</span></div>
+<div class="frame green pad split" style="align-items:center">
+<div style="display:flex;flex-direction:column;gap:16px;align-items:flex-start">
+<p class="label" style="color:#a0cdb8">Gratis tuincatalogus</p>
+<div class="disp" style="color:#fff;font-weight:700;font-size:clamp(28px,3.2vw,42px);line-height:1.1">Het volledige tuinassortiment in één catalogus</div>
+<div class="btn-group"><span class="btn btn-white">Vraag stalen aan</span><span class="btn btn-gw">Bekijk het assortiment</span></div>
+</div>
+<div style="background:#fff;color:#2b2f2c;border-radius:20px;padding:24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px 14px">
+<div class="h3" style="grid-column:1/-1;font-weight:700">Ontvang de tuincatalogus</div>
+<label class="field"><span>Voornaam <span class="req">*</span></span><input type="text"></label>
+<label class="field"><span>Achternaam <span class="req">*</span></span><input type="text"></label>
+<label class="field" style="grid-column:1/-1"><span>E-mailadres <span class="req">*</span></span><input type="email"></label>
+<span class="btn btn-primary" style="grid-column:1/-1">Stuur mij de catalogus</span>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 03 Custom Image -->
+<section class="mod" id="custom-image">
+<div class="mod-head">
+<div class="mod-title"><p class="label">03</p><h2>Custom Image <span class="badge b-ext">Uitbreiding</span></h2><p>Een foto die altijd mooi de gekozen ratio vult, zonder afgeronde hoeken. Nieuw: een cirkel voor portretten en een kaartje op de foto voor een kerncijfer.</p></div>
+<div class="opts">
+<div class="opt"><b>Ratio</b><span class="chip">16:9</span><span class="chip">4:3</span><span class="chip">1:1</span><span class="chip">4:5</span><span class="chip new">cirkel</span></div>
+<div class="opt"><b>Kaart op foto</b><span class="chip new">titel + tekst</span><span class="chip new">linksonder</span></div>
+<div class="opt"><b>Extra</b><span class="chip">bijschrift</span><span class="chip">link</span></div>
+</div>
+</div>
+<div class="ex">
+<div class="ex-label"><b>Dezelfde foto in de ratio's</b></div>
+<div class="grid" style="grid-template-columns:2fr 1.5fr 1.15fr 0.95fr 1.15fr;align-items:end">
+<figure style="margin:0;display:flex;flex-direction:column;gap:8px"><div style="aspect-ratio:16/9;overflow:hidden"><img class="img" src="assets/img/oprit.jpg" alt=""></div><span style="font-size:13px">16:9</span></figure>
+<figure style="margin:0;display:flex;flex-direction:column;gap:8px"><div style="aspect-ratio:4/3;overflow:hidden"><img class="img" src="assets/img/oprit.jpg" alt=""></div><span style="font-size:13px">4:3</span></figure>
+<figure style="margin:0;display:flex;flex-direction:column;gap:8px"><div style="aspect-ratio:1/1;overflow:hidden"><img class="img" src="assets/img/oprit.jpg" alt=""></div><span style="font-size:13px">1:1</span></figure>
+<figure style="margin:0;display:flex;flex-direction:column;gap:8px"><div style="aspect-ratio:4/5;overflow:hidden"><img class="img" src="assets/img/oprit.jpg" alt=""></div><span style="font-size:13px">4:5</span></figure>
+<figure style="margin:0;display:flex;flex-direction:column;gap:8px"><div style="aspect-ratio:1/1;overflow:hidden;border-radius:999px"><img class="img" src="assets/img/oprit.jpg" alt=""></div><span style="font-size:13px">cirkel</span></figure>
+</div>
+</div>
+<div class="ex">
+<div class="ex-label"><b>Met kaart op de foto</b></div>
+<div style="position:relative;max-width:560px"><div style="aspect-ratio:4/3;overflow:hidden"><img class="img" src="assets/img/niel-drone.jpg" alt="Luchtfoto van de productiesite in Niel"></div>
+<div style="position:absolute;left:16px;bottom:16px;background:#fff;border-radius:16px;padding:10px 16px"><strong class="disp" style="display:block;font-weight:700;font-size:22px;line-height:26px;color:#00573c">30+ hectare</strong><span style="font-size:13px">productie en voorraad in Niel</span></div></div>
+</div>
+</section>
+
+<!-- 04 Rich Text -->
+<section class="mod" id="rich-text">
+<div class="mod-head">
+<div class="mod-title"><p class="label">04</p><h2>Rich Text <span class="badge b-ok">Bestaat</span></h2><p>De standaardmodule van HubSpot, voor statements, intro's en afsluitende oproepen. Samen met een Button Group en een Custom Image maak je er ook een blok als "Maak kennis met Kevin" mee.</p></div>
+<div class="opts">
+<div class="opt"><b>Lay-out</b><span class="chip">titel boven</span><span class="chip new">titel links, tekst rechts</span></div>
+<div class="opt"><b>Achtergrond</b><span class="chip">wit</span><span class="chip">lichtgroen-grijs</span><span class="chip new">groen</span></div>
+</div>
+</div>
+<div class="ex">
+<div class="ex-label"><b>Titel links, tekst rechts</b><span>statement</span></div>
+<div class="frame pad split">
+<div style="flex:1 1 200px"><div class="disp" style="color:#00573c;font-weight:700;font-size:24px;line-height:30px">Futureproof sinds 1929.</div></div>
+<div style="flex:2 1 360px"><p class="disp" style="margin:0;color:#00573c;font-size:clamp(20px,2vw,26px);line-height:1.35">Van siergrind en keramiek tot voorgemengde mortels: Coeck levert alles voor tuin en bestrating in één levering, vanuit Niel.</p></div>
+</div>
+</div>
+<div class="ex">
+<div class="ex-label"><b>Rich Text + Button Group, met Custom Image (cirkel) ernaast</b><span>aanspreekpunt</span></div>
+<div class="frame pad split" style="align-items:center">
+<div style="display:flex;flex-direction:column;gap:14px;align-items:flex-start">
+<p class="label">Jouw aanspreekpunt</p>
+<div class="h2">Maak kennis met Kevin</div>
+<p class="p">Je vaste contactpersoon voor Coeck in Nederland.</p>
+<div class="btn-group"><span class="btn btn-primary">Neem contact op met Kevin</span></div>
+</div>
+<div style="display:flex;justify-content:center"><div style="width:200px;height:200px;border-radius:999px;border:2px solid #00573c;padding:6px"><div style="width:100%;height:100%;border-radius:999px;background:#c3e4d4;display:flex;align-items:center;justify-content:center;color:#1d6b52;font-size:14px">[Foto]</div></div></div>
+</div>
+</div>
+<div class="ex">
+<div class="ex-label"><b>Titel boven, op groen</b><span>afsluitende oproep</span></div>
+<div class="frame green pad" style="display:flex;flex-direction:column;gap:16px;align-items:flex-start">
+<div class="h2" style="color:#fff">Klaar om te kiezen?</div>
+<p class="p" style="color:#e5f4ec">Vraag je stalen aan en toon je klanten het echte materiaal.</p>
+<div class="btn-group"><span class="btn btn-white">Vraag stalen aan</span><span class="btn btn-gw">Download eerst de catalogus</span></div>
+</div>
+</div>
+</section>
+
+<!-- 05 Featured List -->
+<section class="mod" id="featured-list">
+<div class="mod-head">
+<div class="mod-title"><p class="label">05</p><h2>Featured List <span class="badge b-ext">Uitbreiding</span></h2><p>De meest veelzijdige module: één lijst met items (icoon, titel, tekst) in vijf weergaven.</p></div>
+<div class="opts">
+<div class="opt"><b>Weergave</b><span class="chip">lijst</span><span class="chip new">kolommen</span><span class="chip new">kaarten</span><span class="chip new">stappen</span><span class="chip">tekst naast beeld</span></div>
+<div class="opt"><b>Icoon</b><span class="chip">vinkje</span><span class="chip new">eigen icoon</span><span class="chip">geen</span></div>
+<div class="opt"><b>Kolommen</b><span class="chip new">2</span><span class="chip new">3</span><span class="chip new">4</span></div>
+<div class="opt"><b>Beeld</b><span class="chip">links</span><span class="chip">rechts</span><span class="chip new">1–3 beelden</span><span class="chip new">tekst scrolt mee</span></div>
+</div>
+</div>
+<div class="ex">
+<div class="ex-label"><b>Lijst met iconen, naast een beeld</b></div>
+<div class="frame pad split" style="align-items:center">
+<div><div style="aspect-ratio:1/1;overflow:hidden"><img class="img" src="assets/img/klinkers-grind.jpg" alt=""></div></div>
+<div style="display:flex;flex-direction:column;gap:10px">
+<div class="h3" style="font-size:24px;line-height:30px;font-weight:700">Alles voor tuin en bestrating</div>
+<div class="benefit"><span class="ico"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00573c" stroke-width="2.4"><path d="M5 12l5 5 9-10"></path></svg></span><div><b>Van siergrind tot mortel</b><span>Een breed aanbod.</span></div></div>
+<div class="benefit"><span class="ico"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00573c" stroke-width="2.4"><path d="M5 12l5 5 9-10"></path></svg></span><div><b>Voorgemengde mortels</b><span>Klaar voor gebruik.</span></div></div>
+<div class="benefit"><span class="ico"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00573c" stroke-width="2.4"><path d="M5 12l5 5 9-10"></path></svg></span><div><b>QR-code op elke verpakking</b><span>Productinfo op maat.</span></div></div>
+</div>
+</div>
+</div>
+<div class="ex">
+<div class="ex-label"><b>Kolommen</b><span>4 kolommen op groen</span></div>
+<div class="frame green pad grid" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:24px">
+<div style="display:flex;flex-direction:column;gap:8px"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7M7 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM17 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"></path></svg><div class="h3" style="color:#fff;font-weight:700">Eigen logistiek</div><p class="p" style="color:#e5f4ec;font-size:14px;line-height:21px">Daardoor lage franco's.</p></div>
+<div style="display:flex;flex-direction:column;gap:8px"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"></path></svg><div class="h3" style="color:#fff;font-weight:700">Breed aanbod</div><p class="p" style="color:#e5f4ec;font-size:14px;line-height:21px">Klinkers, tegels, siergrind en mortels.</p></div>
+<div style="display:flex;flex-direction:column;gap:8px"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><path d="M3 21V9l9-6 9 6v12M8 21v-7h8v7"></path></svg><div class="h3" style="color:#fff;font-weight:700">Veel voorraad</div><p class="p" style="color:#e5f4ec;font-size:14px;line-height:21px">Bestel wanneer je het nodig hebt.</p></div>
+<div style="display:flex;flex-direction:column;gap:8px"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><path d="M7 3h6v4l4 3v11H7zM13 7H7"></path></svg><div class="h3" style="color:#fff;font-weight:700">Scherpe prijzen</div><p class="p" style="color:#e5f4ec;font-size:14px;line-height:21px">Dankzij ons groot volume.</p></div>
+</div>
+</div>
+<div class="ex">
+<div class="ex-label"><b>Kaarten</b><span>2 kolommen, zonder icoon, met een beeld ernaast</span></div>
+<div class="frame grey pad split" style="align-items:center">
+<div style="display:flex;flex-direction:column;gap:14px">
+<p class="label">Voorgemengde mortels</p>
+<div class="h2">Klaar voor gebruik, in dezelfde levering</div>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr))">
+<div class="mcard"><h3>Constructiemortels</h3><p>Metselspecie, Betonmortel, Gietmortel, Blokkenlijm</p></div>
+<div class="mcard"><h3>Vloermortels</h3><p>Stabilisé, Chape, Egalisatie</p></div>
+<div class="mcard"><h3>Tegellijmen</h3><p>Flex Tegellijm C2 TE, Flex Premium</p></div>
+<div class="mcard"><h3>Universeel</h3><p>Universele 4-in-1 mortel</p></div>
+</div>
+</div>
+<div style="background:#fff;aspect-ratio:4/3.4;overflow:hidden"><img class="img" src="assets/img/mortelzak.jpg" alt="Zak Coeck Betonmortel" style="object-fit:contain"></div>
+</div>
+</div>
+<div class="ex">
+<div class="ex-label"><b>Stappen</b></div>
+<div class="frame pad grid" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr))">
+<div class="step"><span class="n">1</span><div class="h3">Vul het formulier in</div><p class="p" style="font-size:14px;line-height:21px">Kies welke stalen je wilt.</p></div>
+<div class="step"><span class="n">2</span><div class="h3">Wij nemen contact op</div><p class="p" style="font-size:14px;line-height:21px">We stemmen je keuze af.</p></div>
+<div class="step"><span class="n">3</span><div class="h3">Beoordeel in het echt</div><p class="p" style="font-size:14px;line-height:21px">Je ontvangt de stalen.</p></div>
+</div>
+</div>
+</section>
+
+<!-- 06 Card Grid -->
+<section class="mod" id="card-grid">
+<div class="mod-head">
+<div class="mod-title"><p class="label">06</p><h2>Card Grid <span class="badge b-ext">Uitbreiding</span></h2><p>Kaarten met beeld en een groene titelbalk. Werkt met elk aantal kaarten: een onvolledige laatste rij lijnt links uit. Nieuw: een compacte kaart zonder foto, met een icoon of een groot cijfer.</p></div>
+<div class="opts">
+<div class="opt"><b>Kaart</b><span class="chip">beeld met titelbalk</span><span class="chip new">compact met icoon</span><span class="chip new">compact met cijfer</span></div>
+<div class="opt"><b>Per rij</b><span class="chip">2</span><span class="chip">3</span><span class="chip">4</span><span class="chip">5</span></div>
+<div class="opt"><b>Ratio</b><span class="chip">3:4</span><span class="chip">4:3</span><span class="chip">1:1</span><span class="chip">16:9</span></div>
+<div class="opt"><b>Mobiel</b><span class="chip">automatisch 2 per rij</span></div>
+</div>
+</div>
+<div class="ex">
+<div class="ex-label"><b>Beeld met titelbalk</b><span>5 per rij, ratio 3:4 · assortiment</span></div>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(130px,1fr))">
+<div class="tile" style="aspect-ratio:3/4"><img class="img" src="assets/img/siergrind.jpg" alt=""><div class="tile-bar"><strong>Siergrind</strong></div></div>
+<div class="tile" style="aspect-ratio:3/4"><img class="img" src="assets/img/grindmat.png" alt=""><div class="tile-bar"><strong>Grindmatten</strong></div></div>
+<div class="tile" style="aspect-ratio:3/4"><img class="img" src="assets/img/keramiek-terras.jpg" alt=""><div class="tile-bar"><strong>Keramiek</strong></div></div>
+<div class="tile" style="aspect-ratio:3/4"><img class="img" src="assets/img/colbloc.jpg" alt=""><div class="tile-bar"><strong>Constructiemortels</strong></div></div>
+<div class="tile" style="aspect-ratio:3/4"><img class="img" src="assets/img/vloermortel.jpg" alt=""><div class="tile-bar"><strong>Vloermortels</strong></div></div>
+</div>
+</div>
+<div class="ex">
+<div class="ex-label"><b>Beeld met titelbalk</b><span>2 per rij, ratio 16:9, met ondertitel</span></div>
+<div class="grid" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+<div class="tile" style="aspect-ratio:16/9"><img class="img" src="assets/img/tegels-grind.jpg" alt=""><div class="tile-bar"><strong>Tuin en bestrating</strong><span>Klinkers, tegels en siergrind</span></div></div>
+<div class="tile" style="aspect-ratio:16/9"><img class="img" src="assets/img/blokken.jpg" alt=""><div class="tile-bar"><strong>Bouwproducten</strong><span>Mortels, cementen en metselstenen</span></div></div>
+</div>
+</div>
+<div class="ex">
+<div class="ex-label"><b>Compact met icoon</b><span>klikbaar · "Verder in het aanbod"</span></div>
+<div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(180px,1fr))">
+<a class="cchip" href="#card-grid"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#00573c" stroke-width="1.8"><path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"></path></svg>IDRO, waterdoorlatend</a>
+<a class="cchip" href="#card-grid"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#00573c" stroke-width="1.8"><path d="M3 5h8v5H3zM13 5h8v5h-8zM3 14h5v5H3zM10 14h11v5H10z"></path></svg>Betonklinkers</a>
+<a class="cchip" href="#card-grid"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#00573c" stroke-width="1.8"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"></path></svg>Betontegels</a>
+<a class="cchip" href="#card-grid"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#00573c" stroke-width="1.8"><circle cx="8" cy="8" r="3"></circle><circle cx="16" cy="8" r="3"></circle><circle cx="8" cy="16" r="3"></circle><circle cx="16" cy="16" r="3"></circle></svg>Siergrind</a>
+<a class="cchip" href="#card-grid"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#00573c" stroke-width="1.8"><path d="M3 17c2 0 2-1.5 4.5-1.5S10 17 12 17s2.5-1.5 4.5-1.5S19 17 21 17M8 14V5M16 14V5M8 8h8"></path></svg>Zwembadafwerking</a>
+</div>
+</div>
+<div class="ex">
+<div class="ex-label"><b>Compact met cijfer</b><span>niet klikbaar · kerncijfers</span></div>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(160px,1fr))">
+<div class="stat"><strong>1929</strong><span>opgericht in Schelle</span></div>
+<div class="stat"><strong>4</strong><span>generaties familiebedrijf</span></div>
+<div class="stat"><strong>857</strong><span>verdelers in België</span></div>
+<div class="stat"><strong>76</strong><span>verdelers in Frankrijk</span></div>
+</div>
+</div>
+</section>
+
+<!-- 07 Gallery -->
+<section class="mod" id="gallery">
+<div class="mod-head">
+<div class="mod-title"><p class="label">07</p><h2>Image gallery met lightbox <span class="badge b-new">Nieuw</span></h2><p>Realisaties als gesloten blok. Klik op een beeld om het groot te bekijken, met vorige en volgende.</p></div>
+<div class="opts">
+<div class="opt"><b>Patroon</b><span class="chip new">mozaïek per 6 foto's</span><span class="chip new">gelijk raster</span></div>
+<div class="opt"><b>Lightbox</b><span class="chip new">alle foto's van de module</span><span class="chip new">bijschrift + teller</span></div>
+<div class="opt"><b>Mobiel</b><span class="chip new">2 kolommen</span></div>
+</div>
+</div>
+<div class="ex">
+<div class="ex-label"><b>Mozaïek</b><span>probeer: klik op een foto</span></div>
+<div class="gal">
+<button type="button" class="gt tall" data-lb aria-label="Klinkers met boordsteen"><img class="img" src="assets/img/boord.jpg" alt="Pad in betonklinkers met boordsteen"></button>
+<button type="button" class="gt wide" data-lb aria-label="Oprit in betonklinkers"><img class="img" src="assets/img/oprit.jpg" alt="Oprit in betonklinkers"></button>
+<button type="button" class="gt" data-lb aria-label="Grindmat in detail"><img class="img" src="assets/img/grindmat.png" alt="Grindstabilisatiemat met siergrind"></button>
+<button type="button" class="gt" data-lb aria-label="Terras in betontegels"><img class="img" src="assets/img/betontegels.jpg" alt="Terras in betontegels"></button>
+<button type="button" class="gt" data-lb aria-label="Tegels in grind"><img class="img" src="assets/img/tegels-grind.jpg" alt="Betontegels in siergrind"></button>
+<button type="button" class="gt" data-lb aria-label="Zwembad met keramische boorden"><img class="img" src="assets/img/zwembad.jpg" alt="Zwembad met keramische boorden"></button>
+</div>
+</div>
+<div class="ex">
+<div class="ex-label"><b>Gelijk raster</b><span>voor wie het eenvoudig wil</span></div>
+<div class="grid" style="grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:150px">
+<button type="button" class="gt" data-lb aria-label="Keramisch terras"><img class="img" src="assets/img/keramiek-terras.jpg" alt="Keramisch terras"></button>
+<button type="button" class="gt" data-lb aria-label="Waterdoorlatend"><img class="img" src="assets/img/idro.jpg" alt="Waterdoorlatende grasdallen"></button>
+<button type="button" class="gt" data-lb aria-label="Klinkers en siergrind"><img class="img" src="assets/img/klinkers-grind.jpg" alt="Klinkers en siergrind"></button>
+</div>
+</div>
+</section>
+
+<!-- 08 Video -->
+<section class="mod" id="video">
+<div class="mod-head">
+<div class="mod-title"><p class="label">08</p><h2>Video <span class="badge b-ok">Bestaat</span></h2><p>Eigen videobestand of YouTube/Vimeo, met een coverbeeld. Vaak naast een Featured List.</p></div>
+<div class="opts">
+<div class="opt"><b>Bron</b><span class="chip">bestand</span><span class="chip">YouTube</span><span class="chip">Vimeo</span></div>
+<div class="opt"><b>Ratio</b><span class="chip">16:9</span><span class="chip">16:10</span></div>
+<div class="opt"><b>Cover</b><span class="chip">eigen coverbeeld</span><span class="chip">groene afspeelknop</span></div>
+</div>
+</div>
+<div class="ex">
+<div class="ex-label"><b>Productie in Niel</b><span>16:10, met coverbeeld · de video zelf volgt</span></div>
+<div style="position:relative;max-width:720px;aspect-ratio:16/10;overflow:hidden"><img class="img" src="assets/img/niel-drone.jpg" alt="Luchtfoto van de productiesite in Niel"><span aria-hidden="true" style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:80px;height:80px;border-radius:999px;background:#00573c;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#fff"></path></svg></span></div>
+</div>
+</section>
+
+<!-- 09 Button Group -->
+<section class="mod" id="button-group">
+<div class="mod-head">
+<div class="mod-title"><p class="label">09</p><h2>Button Group <span class="badge b-ok">Bestaat</span></h2><p>Eén of twee knoppen. Werkt los of onder een andere module (Hero, Rich Text, Featured List). Twee knoppen staan altijd naast elkaar, ook op mobiel.</p></div>
+<div class="opts">
+<div class="opt"><b>Aantal</b><span class="chip">1</span><span class="chip">2</span></div>
+<div class="opt"><b>Stijl</b><span class="chip">primair</span><span class="chip">secundair (lijn)</span><span class="chip">op groen</span></div>
+<div class="opt"><b>Vorm</b><span class="chip new">pil</span><span class="chip new">altijd naast elkaar</span></div>
+</div>
+</div>
+<div class="ex">
+<div class="ex-label"><b>Op een lichte achtergrond</b></div>
+<div class="frame pad"><div class="btn-group"><span class="btn btn-primary">Primair</span><span class="btn btn-outline">Secundair</span></div></div>
+</div>
+<div class="ex">
+<div class="ex-label"><b>Op groen</b></div>
+<div class="frame green pad"><div class="btn-group"><span class="btn btn-white">Primair, wit</span><span class="btn btn-gw">Secundair, wit</span></div></div>
+</div>
+</section>
+
+<!-- 10 Form -->
+<section class="mod" id="form">
+<div class="mod-head">
+<div class="mod-title"><p class="label">10</p><h2>Form <span class="badge b-ext">Uitbreiding</span></h2><p>Het HubSpot-formulier in een witte kaart met afgeronde hoeken en velden als pil. Naast tekst, met optioneel een aanspreekpunt. Na verzenden een bedankscherm.</p></div>
+<div class="opts">
+<div class="opt"><b>Formulier</b><span class="chip">elk HubSpot-formulier</span><span class="chip">velden in groepen</span><span class="chip new">keuzes als pillen</span></div>
+<div class="opt"><b>Ernaast</b><span class="chip">tekst</span><span class="chip new">aanspreekpunt</span><span class="chip">beeld</span></div>
+<div class="opt"><b>Gedrag</b><span class="chip new">tekst scrolt mee</span></div>
+<div class="opt"><b>Na verzenden</b><span class="chip">bedankscherm</span><span class="chip">doorsturen</span></div>
+</div>
+</div>
+<div class="ex">
+<div class="ex-label"><b>Tekst en aanspreekpunt naast het formulier</b><span>probeer: vul in en verstuur</span></div>
+<div class="frame grey pad split">
+<div style="display:flex;flex-direction:column;gap:14px">
+<div class="h2" style="font-size:28px">Download de tuincatalogus</div>
+<p class="p">Je ontvangt de catalogus meteen in je mailbox.</p>
+<div class="contact"><div class="avatar"></div><div style="display:flex;flex-direction:column;font-size:14px;line-height:20px"><span style="color:#5a605c">Liever meteen overleggen?</span><span class="disp" style="color:#00573c;font-weight:600;font-size:17px">[Naam contactpersoon]</span><span style="color:#5a605c">[Functie]</span></div></div>
+</div>
+<form style="background:#fff;border-radius:20px;padding:24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px 14px;align-content:start" onsubmit="event.preventDefault();this.hidden=true;this.nextElementSibling.hidden=false">
+<label class="field"><span>Voornaam <span class="req">*</span></span><input type="text" required></label>
+<label class="field"><span>Achternaam <span class="req">*</span></span><input type="text" required></label>
+<label class="field" style="grid-column:1/-1"><span>E-mailadres <span class="req">*</span></span><input type="email" required></label>
+<button type="submit" class="btn btn-primary" style="grid-column:1/-1">Stuur mij de catalogus</button>
+</form>
+<div hidden style="background:#fff;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:8px;align-items:flex-start"><div class="h3" style="font-weight:700">Bedankt, de catalogus is onderweg</div><p class="p">Zo ziet het bedankscherm eruit.</p></div>
+</div>
+</div>
+</section>
+
+<!-- 11 Footer -->
+<section class="mod" id="footer">
+<div class="mod-head">
+<div class="mod-title"><p class="label">11</p><h2>Footer <span class="badge b-ok">Bestaat</span></h2><p>Logo en contactgegevens, op wit met een dunne lijn erboven.</p></div>
+<div class="opts">
+<div class="opt"><b>Inhoud</b><span class="chip">logo</span><span class="chip">adres</span><span class="chip">telefoon</span><span class="chip">e-mail</span><span class="chip">links</span></div>
+</div>
+</div>
+<div class="ex">
+<div class="frame" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;padding:24px 28px">
+<img src="assets/img/logo.png" alt="Coeck" style="height:30px;width:auto">
+<span style="font-size:14px;color:#5a605c">Coeck nv · De Laetstraat 6, 2845 Niel · +32 3 880 75 00 · info@coeck.be</span>
+</div>
+</div>
+</section>
+
+<p class="note" style="margin-top:24px">De sectie-instellingen van het thema bepalen de achtergrond (wit, lichtgroen-grijs of groen), een afgerond vlak rond de inhoud en de kolom die meescrollt. Zo werken ze bij elke combinatie van modules.</p>
+</main>
+</div>
+
+<div class="lb" hidden role="dialog" aria-modal="true" aria-label="Foto groot bekeken">
+<div style="width:100%;max-width:1100px;display:flex;justify-content:flex-end"><button type="button" class="lbbtn" data-x aria-label="Sluiten">✕</button></div>
+<img id="lb-img" src="" alt="">
+<div style="width:100%;max-width:1100px;display:flex;justify-content:space-between;align-items:center;color:#fff;font-size:15px"><button type="button" class="lbbtn" data-p aria-label="Vorige">←</button><span id="lb-cap"></span><button type="button" class="lbbtn" data-n aria-label="Volgende">→</button></div>
+</div>
+
+<script>
+(function () {
+  var lb = document.querySelector('.lb'), img = document.getElementById('lb-img'), cap = document.getElementById('lb-cap');
+  var set = [], cur = 0;
+  function show(i) { cur = (i + set.length) % set.length; var t = set[cur], im = t.querySelector('img'); img.src = im.getAttribute('src'); img.alt = im.alt; cap.textContent = t.getAttribute('aria-label') + ' · ' + (cur + 1) + ' / ' + set.length; lb.hidden = false; }
+  document.addEventListener('click', function (e) {
+    var t = e.target.closest('[data-lb]');
+    if (t) { set = Array.prototype.slice.call(t.parentElement.querySelectorAll('[data-lb]')); show(set.indexOf(t)); return; }
+    if (lb.hidden) return;
+    if (e.target.closest('[data-p]')) show(cur - 1);
+    else if (e.target.closest('[data-n]')) show(cur + 1);
+    else if (e.target.closest('[data-x]') || e.target === lb) lb.hidden = true;
+  });
+  document.addEventListener('keydown', function (e) { if (lb.hidden) return; if (e.key === 'Escape') lb.hidden = true; if (e.key === 'ArrowLeft') show(cur - 1); if (e.key === 'ArrowRight') show(cur + 1); });
+})();
+</script>
+</body>
+</html>

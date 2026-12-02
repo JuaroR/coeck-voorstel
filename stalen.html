@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Coeck – Stalen aanvragen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Outfit:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#ffffff}
+h1,h2,h3,h4{font-family:'Outfit','Helvetica Neue',Arial,sans-serif}
+a{color:#00573c}a:hover{color:#004530}
+.wrap{max-width:1120px;margin:0 auto;padding-left:24px;padding-right:24px;box-sizing:border-box}
+.img{display:block;width:100%;height:100%;object-fit:cover}
+.ph{display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;box-sizing:border-box;background:#d6dbd7;color:#494e4b;font-size:14px;line-height:20px}
+.label{font-weight:700;font-size:13px;line-height:20px;letter-spacing:1px;text-transform:uppercase;margin:0;color:#00573c}
+.h2{margin:0;color:#00573c;font-weight:700;font-size:clamp(28px,3vw,35px);line-height:1.15}
+.lead{margin:0;font-size:18px;line-height:28px;color:#2b2f2c}
+.muted{color:#5a605c}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 26px;border-radius:999px;font-family:inherit;font-weight:700;font-size:15px;text-decoration:none;box-sizing:border-box;border:2px solid #00573c;cursor:pointer;white-space:nowrap}
+.btn-primary{background:#00573c;color:#ffffff}.btn-primary:hover{background:#004530;border-color:#004530;color:#ffffff}
+.btn-outline{background:transparent;color:#00573c}.btn-outline:hover{background:#00573c;color:#ffffff}
+.nav{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+.navlink{color:#2b2f2c;text-decoration:none;font-size:15px;padding:12px 0}
+.navlink:hover{color:#00573c}
+.split{display:flex;flex-wrap:wrap;gap:clamp(32px,5vw,72px)}
+.check{display:flex;gap:12px;align-items:flex-start;color:#2b2f2c;font-size:17px;line-height:26px}
+.check svg{flex:0 0 20px;margin-top:3px}
+.field{display:flex;flex-direction:column;gap:6px;font-size:14px;line-height:20px;font-weight:700;color:#00573c}
+.field input,.field select{font:inherit;font-weight:400;font-size:16px;color:#2b2f2c;border:1px solid #b8bdb9;background:#ffffff;min-height:48px;padding:0 18px;box-sizing:border-box;border-radius:999px}
+.field input:hover,.field select:hover{border-color:#757a76}
+.req{color:#943f2e}
+.sel{position:relative;display:block}.sel svg{position:absolute;right:18px;top:50%;margin-top:-8px;pointer-events:none}
+.field select{appearance:none;-webkit-appearance:none;width:100%;padding-right:46px}
+
+.fs{border:0;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px 20px}
+.fs legend{padding:0;margin-bottom:12px;font-weight:700;font-size:17px;color:#2b2f2c}
+.pill{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid #b8bdb9;background:#ffffff;font-size:15px;color:#2b2f2c;cursor:pointer}
+.pill input{width:18px;height:18px;margin:0;accent-color:#00573c}
+.step{display:flex;flex-direction:column;gap:12px;background:#f2f4f1;border-radius:16px;padding:24px}
+.step .n{width:40px;height:40px;border-radius:999px;background:#00573c;color:#ffffff;display:flex;align-items:center;justify-content:center;font-family:'Outfit',sans-serif;font-weight:700;font-size:17px}
+.tile{position:relative;overflow:hidden;border-radius:0;aspect-ratio:3 / 4;background:#d6dbd7;display:block;text-decoration:none}
+.tile-bar{position:absolute;left:0;right:0;bottom:0;padding:14px 16px;background:#00573c;color:#ffffff;font-family:'Outfit',sans-serif;font-weight:600;font-size:18px;line-height:22px}
+.chipf{display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border-radius:12px;background:#f2f4f1;font-weight:500;font-size:15px;color:#2b2f2c}
+.contact{display:flex;gap:16px;align-items:center;background:#ffffff;border-radius:16px;padding:16px 20px;max-width:440px;box-sizing:border-box}
+.avatar{flex:0 0 64px;height:64px;border-radius:999px;border:2px solid #00573c;background:#c3e4d4;box-sizing:border-box}
+.clink{display:inline-flex;align-items:center;gap:8px;min-height:32px;color:#00573c;font-size:15px;text-decoration:underline;text-underline-offset:3px}
+.btn-group{display:flex;flex-wrap:nowrap;gap:12px}
+.btn-group .btn{flex:0 1 auto;min-width:0;white-space:normal;text-align:center;line-height:20px;padding-top:12px;padding-bottom:12px}
+[hidden]{{display:none!important}}</style>
+</head>
+<body>
+<div style="font-family: 'DM Sans', 'Helvetica Neue', Arial, sans-serif; color: #2b2f2c; background: #ffffff;">
+
+<!-- 1. Navigation -->
+<header style="background: #ffffff; border-bottom: 1px solid #e8ebe8;">
+<div class="wrap" style="display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 84px; flex-wrap: wrap;">
+<a href="tuin-en-bestrating.html" aria-label="Coeck, naar de startpagina" style="display: inline-flex;"><img src="assets/img/logo.png" alt="Coeck, futureproof since 1929" style="height: 40px; width: auto; display: block;"></a>
+<nav class="nav" aria-label="Hoofdmenu">
+<a class="navlink" href="#s-werkwijze">Zo werkt het</a>
+<a class="navlink" href="#s-assortiment">Assortiment</a>
+<a class="navlink" href="tuin-en-bestrating.html">Tuin en bestrating</a>
+<a class="navlink" href="tel:+3238807500">+32 3 880 75 00</a>
+</nav>
+</div>
+</header>
+
+<!-- 2. Rich Text (intro + aanspreekpunt) + Form -->
+<section id="s-form" style="background: #f2f4f1; padding-top: clamp(48px, 6vw, 88px); padding-bottom: clamp(64px, 8vw, 112px);">
+<div class="wrap" style="display: flex; flex-wrap: wrap; gap: clamp(32px, 5vw, 72px); align-items: flex-start;">
+<div style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 26px; position: sticky; top: 32px;">
+<p class="label">Gratis stalen</p>
+<h1 style="margin: 0; color: #00573c; font-family: 'Outfit', sans-serif; font-weight: 700; font-size: clamp(36px, 4.4vw, 56px); line-height: 1.08;">Kleur en structuur beoordeel je in het echt</h1>
+<p class="lead" style="max-width: 500px;">Handelaar in bouw- of tuinmaterialen? Siergrind en keramiek ogen op een scherm anders dan in de tuin. Vraag stalen aan en kies met het echte materiaal in de hand.</p>
+<div style="display: flex; flex-direction: column; gap: 10px;">
+<div class="check"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#00573c" stroke-width="2.4"><path d="M5 12l5 5 9-10"></path></svg>Siergrind, keramiek en grindmatten</div>
+<div class="check"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#00573c" stroke-width="2.4"><path d="M5 12l5 5 9-10"></path></svg>Toon je klanten het echte materiaal</div>
+<div class="check"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#00573c" stroke-width="2.4"><path d="M5 12l5 5 9-10"></path></svg>Samen kiezen we wat bij je zaak past</div>
+</div>
+<div class="contact">
+<div class="avatar" aria-hidden="true"></div>
+<div style="display: flex; flex-direction: column; gap: 2px; min-width: 0;">
+<span class="muted" style="font-size: 14px; line-height: 20px;">Vragen over je bestelling?</span>
+<span style="color: #00573c; font-family: 'Outfit', sans-serif; font-weight: 600; font-size: 19px; line-height: 26px;">[Naam contactpersoon]</span>
+<span class="muted" style="font-size: 14px; line-height: 20px;">[Functie]</span>
+<div style="display: flex; flex-wrap: wrap; gap: 2px 18px; padding-top: 4px;">
+<a class="clink" href="tel:+3238807500"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"></path></svg>[telefoonnummer]</a>
+<a class="clink" href="mailto:info@coeck.be"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18v12H3zM3 7l9 6 9-6"></path></svg>[e-mailadres]</a>
+</div>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; max-width: 400px;" aria-hidden="true">
+<div style="aspect-ratio: 1 / 1; overflow: hidden; border-radius: 0;"><img class="img" src="assets/img/grindmat.png" alt=""></div>
+<div style="aspect-ratio: 1 / 1; overflow: hidden;"><img class="img" src="assets/img/siergrind.jpg" alt=""></div>
+<div style="aspect-ratio: 1 / 1; overflow: hidden; border-radius: 0;"><img class="img" src="assets/img/colblock.png" alt=""></div>
+<div style="aspect-ratio: 1 / 1; overflow: hidden;"><img class="img" src="assets/img/keramiek-staal.jpg" alt=""></div>
+</div>
+</div>
+
+<form style="flex: 1 1 520px; min-width: 0; background: #ffffff; border-radius: 20px; box-shadow: 0 10px 30px rgba(0, 87, 60, 0.1); padding: clamp(24px, 3vw, 40px); display: flex; flex-direction: column; gap: 28px; box-sizing: border-box;">
+<div style="display: flex; flex-direction: column; gap: 6px;">
+<h2 style="margin: 0; color: #00573c; font-weight: 700; font-size: 25px; line-height: 32px;">Vraag je stalen aan</h2>
+<p class="muted" style="margin: 0; font-size: 15px; line-height: 22px;">Velden met <span class="req">*</span> zijn verplicht. We nemen contact op om je keuze af te stemmen.</p>
+</div>
+<fieldset class="fs">
+<legend>Over jou</legend>
+<label class="field"><span>Voornaam <span class="req" aria-hidden="true">*</span></span><input type="text" name="firstname" autocomplete="given-name" required=""></label>
+<label class="field"><span>Achternaam <span class="req" aria-hidden="true">*</span></span><input type="text" name="lastname" autocomplete="family-name" required=""></label>
+<label class="field"><span>Bedrijfsnaam <span class="req" aria-hidden="true">*</span></span><input type="text" name="company" autocomplete="organization" required=""></label>
+<label class="field">Functie<input type="text" name="jobtitle" autocomplete="organization-title"></label>
+<label class="field"><span>Bedrijfs-e-mail <span class="req" aria-hidden="true">*</span></span><input type="email" name="email" autocomplete="email" required=""></label>
+<label class="field"><span>Telefoonnummer <span class="req" aria-hidden="true">*</span></span><input type="tel" name="phone" autocomplete="tel" required="" placeholder="+31"></label>
+</fieldset>
+<fieldset class="fs">
+<legend>Over je zaak</legend>
+<label class="field"><span>Wat is op jou van toepassing? <span class="req" aria-hidden="true">*</span></span><span class="sel"><select name="customer_category" required=""><option>Maak een keuze</option><option>Handelaar bouwmaterialen</option><option>Tuincentrum</option><option>Aannemer</option><option>Tuinaanlegger</option><option>Andere</option></select><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00573c" stroke-width="2.2"><path d="M6 9l6 6 6-6"></path></svg></span></label>
+<label class="field"><span>Postcode <span class="req" aria-hidden="true">*</span></span><input type="text" name="zip" autocomplete="postal-code" required=""></label>
+</fieldset>
+<fieldset class="fs" style="grid-template-columns: 1fr;">
+<legend>Welke stalen wil je ontvangen?</legend>
+<div style="display: flex; flex-wrap: wrap; gap: 8px;">
+<label class="pill"><input type="checkbox" name="interesse" value="siergrind">Siergrind</label>
+<label class="pill"><input type="checkbox" name="interesse" value="keramiek">Keramiek</label>
+<label class="pill"><input type="checkbox" name="interesse" value="grindmatten">Grindmatten</label>
+<label class="pill"><input type="checkbox" name="interesse" value="mortels">Mortels</label>
+</div>
+</fieldset>
+<div style="display: flex; flex-direction: column; gap: 14px;">
+<label style="display: flex; gap: 12px; align-items: flex-start; font-size: 14px; line-height: 22px; color: #2b2f2c;"><input type="checkbox" name="optin" style="width: 20px; height: 20px; margin: 1px 0 0; accent-color: #00573c;">Ik wil graag productupdates en nieuws van Coeck ontvangen.</label>
+<button type="submit" class="btn btn-primary" style="width: 100%; min-height: 56px; font-size: 16px;">Vraag mijn stalen aan</button>
+<p class="muted" style="margin: 0; font-size: 13px; line-height: 20px;">We gebruiken je gegevens alleen om je aanvraag te behandelen. Meer in ons <a href="#">privacybeleid</a>.</p>
+</div>
+</form><div class="thanks" hidden style="background:#ffffff;color:#2b2f2c;border-radius:20px;padding:32px;display:flex;flex-direction:column;gap:10px;align-self:start"><strong style="font-family:'Outfit',sans-serif;font-weight:700;font-size:24px;line-height:30px;color:#00573c">Bedankt!</strong><span>Dit is het bedankscherm. In dit voorstel wordt niets verstuurd.</span></div>
+</div>
+</section>
+
+<!-- 3. Featured List: zo werkt het -->
+<section id="s-werkwijze" style="padding-top: clamp(64px, 8vw, 112px); padding-bottom: clamp(64px, 8vw, 112px);">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 40px;">
+<div style="display: flex; flex-direction: column; gap: 12px;">
+<p class="label">Zo werkt het</p>
+<h2 class="h2">In drie stappen naar je stalen</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 16px;">
+<div class="step"><span class="n">1</span><h3 style="margin: 0; color: #00573c; font-weight: 700; font-size: 20px; line-height: 28px;">Vul het formulier in</h3><p style="margin: 0; font-size: 16px; line-height: 24px;">Geef je gegevens en kies welke stalen je wilt ontvangen.</p></div>
+<div class="step"><span class="n">2</span><h3 style="margin: 0; color: #00573c; font-weight: 700; font-size: 20px; line-height: 28px;">Wij nemen contact op</h3><p style="margin: 0; font-size: 16px; line-height: 24px;">We stemmen je keuze af op je zaak en je klanten.</p></div>
+<div class="step"><span class="n">3</span><h3 style="margin: 0; color: #00573c; font-weight: 700; font-size: 20px; line-height: 28px;">Beoordeel in het echt</h3><p style="margin: 0; font-size: 16px; line-height: 24px;">Je ontvangt de stalen en bekijkt kleur en structuur ter plaatse.</p></div>
+</div>
+<div><a class="btn btn-primary" href="#s-form">Vraag stalen aan</a></div>
+</div>
+</section>
+
+<!-- 4. Card Grid: assortiment -->
+<section id="s-assortiment" style="background: #f2f4f1; padding-top: clamp(64px, 8vw, 112px); padding-bottom: clamp(64px, 8vw, 112px);">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 40px;">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px;">
+<div style="display: flex; flex-direction: column; gap: 12px;">
+<p class="label">Assortiment</p>
+<h2 class="h2">Jouw klanten, jouw materiaal</h2>
+</div>
+<p class="muted" style="margin: 0; max-width: 420px; font-size: 16px; line-height: 24px;">Een greep uit het gamma waarvan we stalen sturen:</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr)); gap: 12px;">
+<a class="tile" href="#"><img class="img" src="assets/img/siergrind.jpg" alt="Witte siergrind langs een border" style="position: absolute; inset: 0;"><div class="tile-bar">Siergrind</div></a>
+<a class="tile" href="#"><img class="img" src="assets/img/grindmat.png" alt="Grindstabilisatiematten gevuld met siergrind" style="position: absolute; inset: 0;"><div class="tile-bar">Grindmatten</div></a>
+<a class="tile" href="#"><img class="img" src="assets/img/keramiek-terras.jpg" alt="Terras in keramische tegels voor een glazen gevel" style="position: absolute; inset: 0;"><div class="tile-bar">Keramiek</div></a>
+<a class="tile" href="#"><img class="img" src="assets/img/colbloc.jpg" alt="Metselaar plaatst lijmblokken op een pallet" style="position: absolute; inset: 0;"><div class="tile-bar">Constructiemortels</div></a>
+<a class="tile" href="#"><img class="img" src="assets/img/vloermortel.jpg" alt="Vloermortel wordt afgereid met een rij" style="position: absolute; inset: 0;"><div class="tile-bar">Vloermortels</div></a>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px;">
+<span class="label" style="margin-right: 8px;">Ook in het gamma</span>
+<span class="chipf" style="background: #ffffff;">Vloermortels</span><span class="chipf" style="background: #ffffff;">Cementpleisters</span><span class="chipf" style="background: #ffffff;">Universele mortel</span><span class="chipf" style="background: #ffffff;">Cementen</span>
+</div>
+</div>
+</section>
+
+<!-- 5. Featured List, tekst naast beeld (tekst scrolt mee) -->
+<section style="padding-top: clamp(64px, 8vw, 112px); padding-bottom: clamp(64px, 8vw, 112px);">
+<div class="wrap split">
+<div style="flex: 3 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 12px;">
+<div style="aspect-ratio: 16 / 10; overflow: hidden;"><img class="img" src="assets/img/oprit.jpg" alt="Oprit in grijze betonklinkers voor een bakstenen woning"></div>
+<div style="aspect-ratio: 4 / 5; overflow: hidden; border-radius: 0;"><img class="img" src="assets/img/klinkers-grind.jpg" alt="Klinkers met een strook siergrind naast een border"></div>
+<div style="aspect-ratio: 16 / 10; overflow: hidden;"><img class="img" src="assets/img/tegels-grind.jpg" alt="Betontegels in siergrind naast een lijngoot"></div>
+</div>
+<div style="flex: 2 1 360px; min-width: 0;">
+<div style="position: sticky; top: 48px; display: flex; flex-direction: column; gap: 24px; padding-bottom: 24px;">
+<p class="label">Realisaties</p>
+<h2 class="h2">Van staal naar tuin</h2>
+<p class="lead">Een staal toont kleur en structuur. Deze tuinen tonen wat het wordt op grote schaal, van oprit tot terras.</p>
+<div><a class="btn btn-primary" href="#s-form">Vraag stalen aan</a></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 6. Rich Text + Button Group: afsluitende oproep -->
+<section style="padding-bottom: clamp(64px, 8vw, 112px);">
+<div class="wrap">
+<div class="split" style="background: #00573c; border-radius: 28px; padding: clamp(32px, 5vw, 64px); align-items: center;">
+<div style="flex: 1 1 320px; min-width: 0;"><h2 class="h2" style="color: #ffffff;">Klaar om te kiezen?</h2></div>
+<div style="flex: 2 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 24px;">
+<p class="lead" style="color: #e5f4ec; max-width: 560px;">Vraag je stalen aan en toon je klanten het echte materiaal.</p>
+<div class="btn-group">
+<a class="btn" href="#s-form" style="background: #ffffff; border-color: #ffffff; color: #00573c;">Vraag stalen aan</a>
+<a class="btn" href="tuin-en-bestrating.html" style="background: transparent; border-color: #ffffff; color: #ffffff;">Download eerst de catalogus</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 7. Footer -->
+<footer style="background: #ffffff; border-top: 1px solid #e8ebe8;">
+<div class="wrap" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px; padding-top: 28px; padding-bottom: 28px; font-size: 14px; line-height: 22px; color: #5a605c;">
+<img src="assets/img/logo.png" alt="Coeck" style="height: 32px; width: auto; display: block;">
+<span>Coeck nv · De Laetstraat 6, 2845 Niel · +32 3 880 75 00 · <a href="#">info@coeck.be</a></span>
+</div>
+</footer>
+
+</div>
+
+<script>
+document.querySelectorAll('form').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var t=f.nextElementSibling;if(t&&t.classList.contains('thanks')){f.hidden=true;t.hidden=false;}});});
+(function(){var lb=document.querySelector('.lb');if(!lb)return;var img=document.getElementById('lb-img'),cap=document.getElementById('lb-cap'),set=[],cur=0;
+function show(i){cur=(i+set.length)%set.length;var t=set[cur],im=t.querySelector('img');img.src=im.getAttribute('src');img.alt=im.alt;cap.textContent=(t.getAttribute('aria-label')||'').replace(', groot bekijken','')+' · '+(cur+1)+' / '+set.length;lb.hidden=false;}
+document.addEventListener('click',function(e){var t=e.target.closest('.gal a');if(t&&t.querySelector('img')){e.preventDefault();set=[].slice.call(t.parentElement.querySelectorAll('a')).filter(function(a){return a.querySelector('img')});show(set.indexOf(t));return;}
+if(lb.hidden)return;if(e.target.closest('[data-p]'))show(cur-1);else if(e.target.closest('[data-n]'))show(cur+1);else if(e.target.closest('[data-x]')||e.target===lb)lb.hidden=true;});
+document.addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='Escape')lb.hidden=true;if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1);});})();
+</script>
+</body>
+</html>
