@@ -132,12 +132,6 @@ h1{margin:0;color:#00573c;font-weight:700;font-size:clamp(40px,4.4vw,60px);line-
 <p class="label">Coeck · HubSpot-thema</p>
 <h1>Modules en opties</h1>
 <p class="lead">De landingspagina's van Coeck gebruiken dezelfde modules als die van Covarte. Alleen de stijl verschilt: kleuren, letters, afrondingen en knoppen komen uit de design tokens van Coeck. Per module zie je wat je in HubSpot kunt instellen en hoe dat eruitziet.</p>
-<div style="display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14px">
-<span><span class="badge b-ok">Bestaat</span> &nbsp;klaar voor gebruik</span>
-<span><span class="badge b-ext">Uitbreiding</span> &nbsp;bestaande module met nieuwe opties</span>
-<span><span class="badge b-new">Nieuw</span> &nbsp;nog te bouwen</span>
-<span><span class="chip new">blauwe chip</span> &nbsp;= nieuwe optie</span>
-</div>
 </section>
 
 <!-- 00 Basis -->
@@ -181,11 +175,13 @@ h1{margin:0;color:#00573c;font-weight:700;font-size:clamp(40px,4.4vw,60px);line-
 <!-- 01 Navigation -->
 <section class="mod" id="navigation">
 <div class="mod-head">
-<div class="mod-title"><p class="label">01</p><h2>Navigation <span class="badge b-ext">Uitbreiding</span></h2><p>Een witte balk met logo, menu en één knop. Voor een campagnepagina kan het menu weg en komt er een korte tagline in de plaats.</p></div>
+<div class="mod-title"><p class="label">01</p><h2>Navigation</h2><p>Logo, menu en één knop. Bovenaan wit of transparant over de hero; na het scrollen een zwevende box die bovenaan blijft staan. Voor een campagnepagina kan het menu weg en komt er een korte tagline in de plaats.</p></div>
 <div class="opts">
 <div class="opt"><b>Links</b><span class="chip">0–6 menulinks</span><span class="chip">ankers of pagina's</span></div>
 <div class="opt"><b>Knop</b><span class="chip">0–1 CTA</span></div>
-<div class="opt"><b>Extra</b><span class="chip new">tagline in plaats van menu</span><span class="chip new">telefoonnummer</span></div>
+<div class="opt"><b>Extra</b><span class="chip">tagline in plaats van menu</span><span class="chip">telefoonnummer</span></div>
+<div class="opt"><b>Bovenaan</b><span class="chip">wit</span><span class="chip">transparant op foto</span></div>
+<div class="opt"><b>Na scrollen</b><span class="chip">zwevende box</span></div>
 <div class="opt"><b>Mobiel</b><span class="chip">menuknop + uitklapmenu</span></div>
 </div>
 </div>
@@ -208,16 +204,19 @@ h1{margin:0;color:#00573c;font-weight:700;font-size:clamp(40px,4.4vw,60px);line-
 <!-- 02 Hero -->
 <section class="mod" id="hero">
 <div class="mod-head">
-<div class="mod-title"><p class="label">02</p><h2>Hero <span class="badge b-new">Nieuw</span></h2><p>Het eerste blok van elke landingspagina. Eén module met drie lay-outs, zodat je per pagina kiest wat past: een foto naast de tekst, een groen vlak of meteen een formulier.</p></div>
+<div class="mod-title"><p class="label">02</p><h2>Hero</h2><p>Het eerste blok van elke landingspagina. Eén module met vier types: Default (tekst links, foto rechts), Full background (foto over de volle breedte met tekst erop), Kleurvlak (tekst op een vlak in de merkkleur) en Form (tekst links, formulier rechts). Hieronder de types die op deze pagina's gebruikt worden.</p></div>
 <div class="opts">
-<div class="opt"><b>Lay-out</b><span class="chip new">tekst links, foto rechts</span><span class="chip new">groen vlak</span><span class="chip new">tekst links, formulier rechts</span></div>
-<div class="opt"><b>Inhoud</b><span class="chip new">label</span><span class="chip new">titel</span><span class="chip new">intro</span><span class="chip new">voordelen (0–4)</span><span class="chip new">Button Group</span></div>
-<div class="opt"><b>Achtergrond</b><span class="chip new">lichtgroen-grijs</span><span class="chip new">groen met B uit het logo</span></div>
-<div class="opt"><b>Rechts</b><span class="chip new">foto</span><span class="chip new">foto met kaart</span><span class="chip new">HubSpot-formulier</span><span class="chip new">niets</span></div>
+<div class="opt"><b>Type</b><span class="chip">Default (tekst links, foto rechts)</span><span class="chip">Full background</span><span class="chip">Kleurvlak</span><span class="chip">Form</span></div>
+<div class="opt"><b>Inhoud</b><span class="chip">label</span><span class="chip">titel</span><span class="chip">intro</span><span class="chip">Button Group</span></div>
+<div class="opt"><b>Onder de tekst</b><span class="chip">voordelen (0–4)</span><span class="chip">gewone tekst</span><span class="chip">rij met afbeeldingen</span></div>
+<div class="opt"><b>Beeld</b><span class="chip">foto links of rechts</span><span class="chip">foto met kaart</span><span class="chip">overlay licht / middel / donker</span></div>
+<div class="opt"><b>Kleurvlak</b><span class="chip">lichtgroen-grijs</span><span class="chip">groen</span><span class="chip">B uit het logo</span></div>
+<div class="opt"><b>Formulier</b><span class="chip">HubSpot-formulier</span><span class="chip">aanspreekpunt</span></div>
+<div class="opt"><b>Hoogte</b><span class="chip">schermvullend</span><span class="chip">compact</span></div>
 </div>
 </div>
 <div class="ex">
-<div class="ex-label"><b>A. Tekst links, foto rechts</b><span>met kaart op de foto · pagina Tuin en bestrating</span></div>
+<div class="ex-label"><b>Type: Default</b><span>met kaart op de foto · pagina Tuin en bestrating</span></div>
 <div class="frame grey pad split" style="align-items:center">
 <div style="display:flex;flex-direction:column;gap:16px;align-items:flex-start">
 <p class="label">Tuin en bestrating</p>
@@ -230,7 +229,7 @@ h1{margin:0;color:#00573c;font-weight:700;font-size:clamp(40px,4.4vw,60px);line-
 </div>
 </div>
 <div class="ex">
-<div class="ex-label"><b>B. Groen vlak</b><span>met de B uit het logo · met of zonder foto rechts</span></div>
+<div class="ex-label"><b>Type: Kleurvlak</b><span>met de B uit het logo · met of zonder foto rechts</span></div>
 <div class="frame green" style="position:relative;overflow:hidden">
 <svg aria-hidden="true" viewBox="0 0 330 503" style="position:absolute;right:-30px;top:50%;transform:translateY(-50%);height:130%;width:auto"><g fill="#1d6b52"><rect x="0" y="0" width="101" height="503"></rect><path d="M210 0 A118 118 0 0 1 210 236 Z"></path><path d="M210 267 A118 118 0 0 1 210 503 Z"></path></g></svg>
 <div class="pad split" style="position:relative;align-items:center">
@@ -245,7 +244,7 @@ h1{margin:0;color:#00573c;font-weight:700;font-size:clamp(40px,4.4vw,60px);line-
 </div>
 </div>
 <div class="ex">
-<div class="ex-label"><b>C. Tekst links, formulier rechts</b><span>op groen · voor een catalogus- of prijsaanvraag</span></div>
+<div class="ex-label"><b>Type: Form</b><span>op groen · voor een catalogus- of prijsaanvraag</span></div>
 <div class="frame green pad split" style="align-items:center">
 <div style="display:flex;flex-direction:column;gap:16px;align-items:flex-start">
 <p class="label" style="color:#a0cdb8">Gratis tuincatalogus</p>
@@ -266,49 +265,36 @@ h1{margin:0;color:#00573c;font-weight:700;font-size:clamp(40px,4.4vw,60px);line-
 <!-- 03 Custom Image -->
 <section class="mod" id="custom-image">
 <div class="mod-head">
-<div class="mod-title"><p class="label">03</p><h2>Custom Image <span class="badge b-ext">Uitbreiding</span></h2><p>Een foto die altijd mooi de gekozen ratio vult, zonder afgeronde hoeken. Nieuw: een cirkel voor portretten en een kaartje op de foto voor een kerncijfer.</p></div>
+<div class="mod-title"><p class="label">03</p><h2>Custom Image</h2><p>Een foto die altijd mooi de gekozen ratio vult. Tekst op het beeld hoort bij de Hero, niet hier.</p></div>
 <div class="opts">
-<div class="opt"><b>Ratio</b><span class="chip">16:9</span><span class="chip">4:3</span><span class="chip">1:1</span><span class="chip">4:5</span><span class="chip new">cirkel</span></div>
-<div class="opt"><b>Kaart op foto</b><span class="chip new">titel + tekst</span><span class="chip new">linksonder</span></div>
+<div class="opt"><b>Ratio</b><span class="chip">16:9</span><span class="chip">4:3</span><span class="chip">1:1</span><span class="chip">4:5</span></div>
 <div class="opt"><b>Extra</b><span class="chip">bijschrift</span><span class="chip">link</span></div>
 </div>
 </div>
 <div class="ex">
 <div class="ex-label"><b>Dezelfde foto in de ratio's</b></div>
-<div class="grid" style="grid-template-columns:2fr 1.5fr 1.15fr 0.95fr 1.15fr;align-items:end">
+<div class="grid" style="grid-template-columns:2fr 1.5fr 1.15fr 0.95fr;align-items:end">
 <figure style="margin:0;display:flex;flex-direction:column;gap:8px"><div style="aspect-ratio:16/9;overflow:hidden"><img class="img" src="assets/img/oprit.jpg" alt=""></div><span style="font-size:13px">16:9</span></figure>
 <figure style="margin:0;display:flex;flex-direction:column;gap:8px"><div style="aspect-ratio:4/3;overflow:hidden"><img class="img" src="assets/img/oprit.jpg" alt=""></div><span style="font-size:13px">4:3</span></figure>
 <figure style="margin:0;display:flex;flex-direction:column;gap:8px"><div style="aspect-ratio:1/1;overflow:hidden"><img class="img" src="assets/img/oprit.jpg" alt=""></div><span style="font-size:13px">1:1</span></figure>
 <figure style="margin:0;display:flex;flex-direction:column;gap:8px"><div style="aspect-ratio:4/5;overflow:hidden"><img class="img" src="assets/img/oprit.jpg" alt=""></div><span style="font-size:13px">4:5</span></figure>
-<figure style="margin:0;display:flex;flex-direction:column;gap:8px"><div style="aspect-ratio:1/1;overflow:hidden;border-radius:999px"><img class="img" src="assets/img/oprit.jpg" alt=""></div><span style="font-size:13px">cirkel</span></figure>
 </div>
-</div>
-<div class="ex">
-<div class="ex-label"><b>Met kaart op de foto</b></div>
-<div style="position:relative;max-width:560px"><div style="aspect-ratio:4/3;overflow:hidden"><img class="img" src="assets/img/niel-drone.jpg" alt="Luchtfoto van de productiesite in Niel"></div>
-<div style="position:absolute;left:16px;bottom:16px;background:#fff;border-radius:16px;padding:10px 16px"><strong class="disp" style="display:block;font-weight:700;font-size:22px;line-height:26px;color:#00573c">30+ hectare</strong><span style="font-size:13px">productie en voorraad in Niel</span></div></div>
 </div>
 </section>
 
 <!-- 04 Rich Text -->
 <section class="mod" id="rich-text">
 <div class="mod-head">
-<div class="mod-title"><p class="label">04</p><h2>Rich Text <span class="badge b-ok">Bestaat</span></h2><p>De standaardmodule van HubSpot: één tekstblok met label, titel, tekst en links. Het is geen vaste lay-out met twee kolommen. Je zet de module over de volle breedte, of naast een andere module in een sectie met kolommen, bijvoorbeeld naast een Custom Image.</p></div>
+<div class="mod-title"><p class="label">04</p><h2>Rich Text</h2><p>De common Rich Text-module van HubSpot: één tekstblok met label, titel, tekst en links. Het is geen vaste lay-out met twee kolommen. Je zet de module over de volle breedte, of naast een andere module in een sectie met kolommen, bijvoorbeeld naast een Custom Image.</p></div>
 <div class="opts">
-<div class="opt"><b>Inhoud</b><span class="chip">label</span><span class="chip">titel</span><span class="chip">tekst</span><span class="chip">links</span></div>
+<div class="opt"><b>Inhoud</b><span class="chip">label</span><span class="chip">titel</span><span class="chip">tekst</span><span class="chip">links</span><span class="chip">vet en lijsten</span></div>
 <div class="opt"><b>Plaats</b><span class="chip">volle breedte</span><span class="chip">naast een andere module</span></div>
-<div class="opt"><b>Achtergrond</b><span class="chip">wit</span><span class="chip">lichtgroen-grijs</span><span class="chip new">groen</span></div>
+<div class="opt"><b>Sectie</b><span class="chip">kolommen</span><span class="chip">verticale lijn tussen kolommen</span></div>
+<div class="opt"><b>Achtergrond</b><span class="chip">wit</span><span class="chip">lichtgroen-grijs</span><span class="chip">groen</span></div>
 </div>
 </div>
 <div class="ex">
-<div class="ex-label"><b>Alleen Rich Text, volle breedte</b><span>statement</span></div>
-<div class="frame pad" style="display:flex;flex-direction:column;gap:12px">
-<p class="label">Futureproof sinds 1929</p>
-<p class="disp" style="margin:0;max-width:820px;color:#00573c;font-size:clamp(20px,2vw,26px);line-height:1.35">Van siergrind en keramiek tot voorgemengde mortels: Coeck levert alles voor tuin en bestrating in één levering, vanuit Niel.</p>
-</div>
-</div>
-<div class="ex">
-<div class="ex-label"><b>Gewone Rich Text, volle breedte</b><span>subtitel, titel en tekst</span></div>
+<div class="ex-label"><b>Gewone Rich Text, volle breedte</b><span>label, titel en tekst</span></div>
 <div class="frame pad" style="display:flex;flex-direction:column;gap:14px">
 <div class="rt-part"><p class="label">Over Coeck</p><span class="rt-tag">Subtitel</span></div>
 <div class="rt-part"><div class="h2" style="max-width:720px">Nieuw in Nederland, niet nieuw in het vak</div><span class="rt-tag">Titel</span></div>
@@ -341,12 +327,15 @@ h1{margin:0;color:#00573c;font-weight:700;font-size:clamp(40px,4.4vw,60px);line-
 <!-- 05 Featured List -->
 <section class="mod" id="featured-list">
 <div class="mod-head">
-<div class="mod-title"><p class="label">05</p><h2>Featured List <span class="badge b-ext">Uitbreiding</span></h2><p>De meest veelzijdige module: één lijst met items (icoon, titel, tekst) in vijf weergaven.</p></div>
+<div class="mod-title"><p class="label">05</p><h2>Featured List</h2><p>De meest veelzijdige module: één lijst met items (icoon, titel, tekst) in zes weergaven. Items voeg je onbeperkt toe: drie kerncijfers kunnen er ook zes zijn.</p></div>
 <div class="opts">
-<div class="opt"><b>Weergave</b><span class="chip">lijst</span><span class="chip new">kolommen</span><span class="chip new">kaarten</span><span class="chip new">stappen</span><span class="chip">tekst naast beeld</span></div>
-<div class="opt"><b>Icoon</b><span class="chip">vinkje</span><span class="chip new">eigen icoon</span><span class="chip">geen</span></div>
-<div class="opt"><b>Kolommen</b><span class="chip new">2</span><span class="chip new">3</span><span class="chip new">4</span></div>
-<div class="opt"><b>Beeld</b><span class="chip">links</span><span class="chip">rechts</span><span class="chip new">1–3 beelden</span><span class="chip new">tekst scrolt mee</span></div>
+<div class="opt"><b>Items</b><span class="chip">onbeperkt toevoegen</span><span class="chip">volgorde slepen</span></div>
+<div class="opt"><b>Weergave</b><span class="chip">lijst</span><span class="chip">kolommen</span><span class="chip">kaarten</span><span class="chip">kerncijfers</span><span class="chip">stappen</span><span class="chip">tekst naast beeld</span></div>
+<div class="opt"><b>Icoon</b><span class="chip">vinkje</span><span class="chip">eigen icoon</span><span class="chip">vorm uit het logo</span><span class="chip">geen</span></div>
+<div class="opt"><b>Kolommen</b><span class="chip">2</span><span class="chip">3</span><span class="chip">4</span></div>
+<div class="opt"><b>Naast beeld</b><span class="chip">lijst</span><span class="chip">rich text</span></div>
+<div class="opt"><b>Beeld</b><span class="chip">links</span><span class="chip">rechts</span><span class="chip">1–3 beelden</span></div>
+<div class="opt"><b>Gedrag</b><span class="chip">tekst scrolt mee</span><span class="chip">lijn aan/uit</span></div>
 </div>
 </div>
 <div class="ex">
@@ -359,6 +348,15 @@ h1{margin:0;color:#00573c;font-weight:700;font-size:clamp(40px,4.4vw,60px);line-
 <div class="benefit"><span class="ico"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00573c" stroke-width="2.4"><path d="M5 12l5 5 9-10"></path></svg></span><div><b>Voorgemengde mortels</b><span>Klaar voor gebruik.</span></div></div>
 <div class="benefit"><span class="ico"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00573c" stroke-width="2.4"><path d="M5 12l5 5 9-10"></path></svg></span><div><b>QR-code op elke verpakking</b><span>Productinfo op maat.</span></div></div>
 </div>
+</div>
+</div>
+<div class="ex">
+<div class="ex-label"><b>Kerncijfers</b><span>weergave kerncijfers · groot cijfer met korte tekst</span></div>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(160px,1fr))">
+<div class="stat"><strong>1929</strong><span>opgericht in Schelle</span></div>
+<div class="stat"><strong>4</strong><span>generaties familiebedrijf</span></div>
+<div class="stat"><strong>857</strong><span>verdelers in België</span></div>
+<div class="stat"><strong>76</strong><span>verdelers in Frankrijk</span></div>
 </div>
 </div>
 <div class="ex">
@@ -399,12 +397,14 @@ h1{margin:0;color:#00573c;font-weight:700;font-size:clamp(40px,4.4vw,60px);line-
 <!-- 06 Card Grid -->
 <section class="mod" id="card-grid">
 <div class="mod-head">
-<div class="mod-title"><p class="label">06</p><h2>Card Grid <span class="badge b-ext">Uitbreiding</span></h2><p>Kaarten met beeld en een groene titelbalk. Werkt met elk aantal kaarten: een onvolledige laatste rij lijnt links uit. Nieuw: een compacte kaart zonder foto, met een icoon of een groot cijfer.</p></div>
+<div class="mod-title"><p class="label">06</p><h2>Card Grid</h2><p>Kaarten met beeld en een groene titelbalk. Werkt met elk aantal kaarten: een onvolledige laatste rij lijnt links uit. Ook als compacte kaart zonder foto, met een icoon.</p></div>
 <div class="opts">
-<div class="opt"><b>Kaart</b><span class="chip">beeld met titelbalk</span><span class="chip new">compact met icoon</span><span class="chip new">compact met cijfer</span></div>
-<div class="opt"><b>Compact</b><span class="chip new">icoon naast tekst</span><span class="chip new">icoon boven tekst</span></div>
-<div class="opt"><b>Per rij</b><span class="chip">2</span><span class="chip">3</span><span class="chip">4</span><span class="chip">5</span></div>
-<div class="opt"><b>Ratio</b><span class="chip">3:4</span><span class="chip">4:3</span><span class="chip">1:1</span><span class="chip">16:9</span></div>
+<div class="opt"><b>Kaarten</b><span class="chip">onbeperkt toevoegen</span></div>
+<div class="opt"><b>Kaart</b><span class="chip">beeld met titelbalk</span><span class="chip">compact met icoon</span></div>
+<div class="opt"><b>Compact</b><span class="chip">icoon naast tekst</span><span class="chip">icoon boven tekst</span></div>
+<div class="opt"><b>Per rij</b><span class="chip">2</span><span class="chip">3</span><span class="chip">4</span><span class="chip">5</span><span class="chip">6</span></div>
+<div class="opt"><b>Ratio</b><span class="chip">2:3</span><span class="chip">3:4</span><span class="chip">4:3</span><span class="chip">1:1</span><span class="chip">16:9</span></div>
+<div class="opt"><b>Extra</b><span class="chip">tags onder de kaarten</span><span class="chip">knop eronder</span></div>
 <div class="opt"><b>Mobiel</b><span class="chip">automatisch 2 per rij</span></div>
 </div>
 </div>
@@ -444,25 +444,17 @@ h1{margin:0;color:#00573c;font-weight:700;font-size:clamp(40px,4.4vw,60px);line-
 <a class="vcard" href="#card-grid"><span class="ico" style="width:44px;height:44px;flex-basis:44px"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#00573c" stroke-width="1.8"><path d="M3 17c2 0 2-1.5 4.5-1.5S10 17 12 17s2.5-1.5 4.5-1.5S19 17 21 17M8 14V5M16 14V5M8 8h8"></path></svg></span><b>Zwembadafwerking</b><span>Boorden en tegels rond het zwembad.</span></a>
 </div>
 </div>
-<div class="ex">
-<div class="ex-label"><b>Compact met cijfer</b><span>niet klikbaar · kerncijfers</span></div>
-<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(160px,1fr))">
-<div class="stat"><strong>1929</strong><span>opgericht in Schelle</span></div>
-<div class="stat"><strong>4</strong><span>generaties familiebedrijf</span></div>
-<div class="stat"><strong>857</strong><span>verdelers in België</span></div>
-<div class="stat"><strong>76</strong><span>verdelers in Frankrijk</span></div>
-</div>
-</div>
 </section>
 
 <!-- 07 Gallery -->
 <section class="mod" id="gallery">
 <div class="mod-head">
-<div class="mod-title"><p class="label">07</p><h2>Image gallery met lightbox <span class="badge b-new">Nieuw</span></h2><p>Realisaties als gesloten blok. Klik op een beeld om het groot te bekijken, met vorige en volgende.</p></div>
+<div class="mod-title"><p class="label">07</p><h2>Image gallery met lightbox</h2><p>Realisaties als gesloten blok. Klik op een beeld om het groot te bekijken, met vorige en volgende.</p></div>
 <div class="opts">
-<div class="opt"><b>Patroon</b><span class="chip new">mozaïek per 6 foto's</span><span class="chip new">gelijk raster</span></div>
-<div class="opt"><b>Lightbox</b><span class="chip new">alle foto's van de module</span><span class="chip new">bijschrift + teller</span></div>
-<div class="opt"><b>Mobiel</b><span class="chip new">2 kolommen</span></div>
+<div class="opt"><b>Foto's</b><span class="chip">onbeperkt toevoegen</span></div>
+<div class="opt"><b>Patroon</b><span class="chip">mozaïek per 6 foto's</span><span class="chip">gelijk raster</span></div>
+<div class="opt"><b>Lightbox</b><span class="chip">alle foto's van de module</span><span class="chip">bijschrift + teller</span></div>
+<div class="opt"><b>Mobiel</b><span class="chip">2 kolommen</span></div>
 </div>
 </div>
 <div class="ex">
@@ -489,11 +481,11 @@ h1{margin:0;color:#00573c;font-weight:700;font-size:clamp(40px,4.4vw,60px);line-
 <!-- 08 Video -->
 <section class="mod" id="video">
 <div class="mod-head">
-<div class="mod-title"><p class="label">08</p><h2>Video <span class="badge b-ok">Bestaat</span></h2><p>Eigen videobestand of YouTube/Vimeo, met een coverbeeld. Vaak naast een Featured List.</p></div>
+<div class="mod-title"><p class="label">08</p><h2>Video</h2><p>Eigen videobestand of YouTube/Vimeo, met een coverbeeld. Vaak naast een Featured List.</p></div>
 <div class="opts">
 <div class="opt"><b>Bron</b><span class="chip">bestand</span><span class="chip">YouTube</span><span class="chip">Vimeo</span></div>
 <div class="opt"><b>Ratio</b><span class="chip">16:9</span><span class="chip">16:10</span></div>
-<div class="opt"><b>Cover</b><span class="chip">eigen coverbeeld</span><span class="chip">groene afspeelknop</span></div>
+<div class="opt"><b>Cover</b><span class="chip">eigen coverbeeld</span><span class="chip">afspeelknop in merkkleur</span></div>
 </div>
 </div>
 <div class="ex">
@@ -505,11 +497,12 @@ h1{margin:0;color:#00573c;font-weight:700;font-size:clamp(40px,4.4vw,60px);line-
 <!-- 09 Button Group -->
 <section class="mod" id="button-group">
 <div class="mod-head">
-<div class="mod-title"><p class="label">09</p><h2>Button Group <span class="badge b-ok">Bestaat</span></h2><p>Eén of twee knoppen. Werkt los of onder een andere module (Hero, Rich Text, Featured List, CTA Banner). Twee knoppen staan altijd naast elkaar, ook op mobiel.</p></div>
+<div class="mod-title"><p class="label">09</p><h2>Button Group</h2><p>Eén of twee knoppen. Werkt los of onder een andere module (Hero, Rich Text, Featured List, CTA Banner). Twee knoppen kunnen ook op mobiel naast elkaar blijven staan.</p></div>
 <div class="opts">
 <div class="opt"><b>Aantal</b><span class="chip">1</span><span class="chip">2</span></div>
-<div class="opt"><b>Stijl</b><span class="chip">primair</span><span class="chip">secundair (lijn)</span><span class="chip">op groen</span></div>
-<div class="opt"><b>Vorm</b><span class="chip new">pil</span><span class="chip new">altijd naast elkaar</span></div>
+<div class="opt"><b>Stijl</b><span class="chip">primair</span><span class="chip">secundair (lijn)</span><span class="chip">op foto of kleurvlak</span></div>
+<div class="opt"><b>Primair</b><span class="chip">groen</span><span class="chip">donkergroen</span></div>
+<div class="opt"><b>Gedrag</b><span class="chip">altijd naast elkaar</span></div>
 </div>
 </div>
 <div class="ex">
@@ -525,11 +518,12 @@ h1{margin:0;color:#00573c;font-weight:700;font-size:clamp(40px,4.4vw,60px);line-
 <!-- 10 CTA Banner -->
 <section class="mod" id="cta-banner">
 <div class="mod-head">
-<div class="mod-title"><p class="label">10</p><h2>CTA Banner <span class="badge b-new">Nieuw</span></h2><p>Een belangrijke module: een opvallend vlak dat aanzet tot actie, met titel, korte tekst en een Button Group. Voor de afsluitende oproep onderaan, of halverwege de pagina met een aanspreekpunt erbij. Wordt apart gebouwd.</p></div>
+<div class="mod-title"><p class="label">10</p><h2>CTA Banner</h2><p>Een opvallend vlak dat aanzet tot actie: titel, korte tekst en een Button Group. Voor de afsluitende oproep onderaan, of halverwege de pagina met een aanspreekpunt erbij.</p></div>
 <div class="opts">
-<div class="opt"><b>Inhoud</b><span class="chip new">titel</span><span class="chip new">tekst</span><span class="chip new">Button Group</span></div>
-<div class="opt"><b>Achtergrond</b><span class="chip new">groen</span><span class="chip new">lichtgroen-grijs</span><span class="chip new">wit met lijn</span></div>
-<div class="opt"><b>Beeld</b><span class="chip new">geen</span><span class="chip new">foto</span><span class="chip new">portret in cirkel</span></div>
+<div class="opt"><b>Inhoud</b><span class="chip">label</span><span class="chip">titel</span><span class="chip">tekst</span><span class="chip">Button Group</span></div>
+<div class="opt"><b>Uitlijning</b><span class="chip">links</span><span class="chip">gecentreerd</span></div>
+<div class="opt"><b>Achtergrond</b><span class="chip">wit met lijn</span><span class="chip">lichtgroen-grijs</span><span class="chip">groen</span><span class="chip">foto met overlay</span></div>
+<div class="opt"><b>Beeld</b><span class="chip">geen</span><span class="chip">foto ernaast</span><span class="chip">portret in cirkel (aanspreekpunt)</span></div>
 </div>
 </div>
 <div class="ex">
@@ -568,11 +562,11 @@ h1{margin:0;color:#00573c;font-weight:700;font-size:clamp(40px,4.4vw,60px);line-
 <!-- 11 Form -->
 <section class="mod" id="form">
 <div class="mod-head">
-<div class="mod-title"><p class="label">11</p><h2>Form <span class="badge b-ext">Uitbreiding</span></h2><p>Het HubSpot-formulier in een witte kaart met afgeronde hoeken en velden als pil. Naast tekst, met optioneel een aanspreekpunt. Na verzenden een bedankscherm.</p></div>
+<div class="mod-title"><p class="label">11</p><h2>Form</h2><p>Het HubSpot-formulier in een witte kaart met afgeronde hoeken en velden als pil. Naast tekst, met optioneel een aanspreekpunt. Na verzenden een bedankscherm.</p></div>
 <div class="opts">
-<div class="opt"><b>Formulier</b><span class="chip">elk HubSpot-formulier</span><span class="chip">velden in groepen</span><span class="chip new">keuzes als pillen</span></div>
-<div class="opt"><b>Ernaast</b><span class="chip">tekst</span><span class="chip new">aanspreekpunt</span><span class="chip">beeld</span></div>
-<div class="opt"><b>Gedrag</b><span class="chip new">tekst scrolt mee</span></div>
+<div class="opt"><b>Formulier</b><span class="chip">elk HubSpot-formulier</span><span class="chip">velden in groepen</span><span class="chip">keuzes als pillen</span></div>
+<div class="opt"><b>Ernaast</b><span class="chip">tekst</span><span class="chip">aanspreekpunt</span><span class="chip">beeld</span></div>
+<div class="opt"><b>Gedrag</b><span class="chip">tekst of formulier scrolt mee</span></div>
 <div class="opt"><b>Na verzenden</b><span class="chip">bedankscherm</span><span class="chip">doorsturen</span></div>
 </div>
 </div>
@@ -598,7 +592,7 @@ h1{margin:0;color:#00573c;font-weight:700;font-size:clamp(40px,4.4vw,60px);line-
 <!-- 12 Footer -->
 <section class="mod" id="footer">
 <div class="mod-head">
-<div class="mod-title"><p class="label">12</p><h2>Footer <span class="badge b-ok">Bestaat</span></h2><p>Logo en contactgegevens, op wit met een dunne lijn erboven.</p></div>
+<div class="mod-title"><p class="label">12</p><h2>Footer</h2><p>Logo en contactgegevens, op wit met een dunne lijn erboven.</p></div>
 <div class="opts">
 <div class="opt"><b>Inhoud</b><span class="chip">logo</span><span class="chip">adres</span><span class="chip">telefoon</span><span class="chip">e-mail</span><span class="chip">links</span></div>
 </div>
