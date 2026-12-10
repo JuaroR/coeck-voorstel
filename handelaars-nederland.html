@@ -11,10 +11,9 @@
 body{margin:0;background:#ffffff}
 h1,h2,h3,h4{font-family:'Outfit','Helvetica Neue',Arial,sans-serif}
 a{color:#00573c}a:hover{color:#004530}
-.wrap{max-width:1120px;margin:0 auto;padding-left:24px;padding-right:24px;box-sizing:border-box}
 .img{display:block;width:100%;height:100%;object-fit:cover}
 .label{font-weight:700;font-size:13px;line-height:20px;letter-spacing:1px;text-transform:uppercase;margin:0;color:#00573c}
-.h2{margin:0;color:#00573c;font-weight:700;font-size:clamp(28px,3vw,35px);line-height:1.15}
+.h2{margin:0;color:#00573c;font-weight:700;font-size:clamp(32px,3.2vw,44px);line-height:1.12}
 .lead{margin:0;font-size:18px;line-height:28px;color:#2b2f2c}
 .muted{color:#5a605c}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;border-radius:999px;font-family:inherit;font-weight:700;font-size:16px;text-decoration:none;box-sizing:border-box;border:2px solid #00573c;cursor:pointer;white-space:nowrap}
@@ -26,17 +25,20 @@ a{color:#00573c}a:hover{color:#004530}
 .mod,.miss{display:inline-flex;align-items:center;gap:6px;min-height:26px;padding:0 10px;border-radius:6px;font-family:'DM Sans',sans-serif;font-weight:700;font-size:12px;line-height:16px;letter-spacing:0.2px}
 .mod{background:#dde9f2;color:#0f4469}
 .miss{background:#f5ecd3;color:#54391d;border:1px dashed #996b24}
-.split{display:flex;flex-wrap:wrap;gap:clamp(32px,5vw,72px)}
+.wrap{max-width:1120px;margin:0 auto;padding-left:16px;padding-right:16px;box-sizing:border-box}
+.split{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:16px;row-gap:32px}
+.split>*{grid-column:1/-1;min-width:0}
+@media (min-width:1280px){.wrap{padding-left:32px;padding-right:32px}.split{grid-template-columns:repeat(12,minmax(0,1fr));column-gap:32px}.d4{grid-column:span 4}.d5{grid-column:span 5}.d6{grid-column:span 6}.d7{grid-column:span 7}.d8{grid-column:span 8}}
 .usp h3{margin:0;color:#ffffff;font-weight:700;font-size:20px;line-height:26px}
 .usp p{margin:0;color:#e5f4ec;font-size:16px;line-height:24px}
 .tile{position:relative;overflow:hidden;aspect-ratio:16 / 9;background:#d6dbd7;display:block;text-decoration:none}
 .tile-bar{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:16px 20px;background:#00573c;color:#ffffff}
-.tile-bar strong{display:block;font-family:'Outfit',sans-serif;font-weight:600;font-size:21px;line-height:26px}
+.tile-bar strong{display:block;font-family:'Outfit',sans-serif;font-weight:600;font-size:22px;line-height:28px}
 .tile-bar span{display:block;font-size:14px;line-height:20px;color:#e5f4ec}
 .chip{display:flex;align-items:center;gap:14px;background:#f2f4f1;border-radius:16px;padding:18px;min-height:84px;box-sizing:border-box;font-family:'Outfit',sans-serif;font-weight:600;color:#00573c;font-size:17px;line-height:22px;text-decoration:none}
 .chip:hover{background:#e5f4ec;color:#004530}
 .mcard{background:#ffffff;border-radius:16px;padding:20px 18px}
-.mcard h3{margin:0 0 8px;color:#00573c;font-weight:600;font-size:19px;line-height:24px}
+.mcard h3{margin:0 0 8px;color:#00573c;font-weight:600;font-size:20px;line-height:26px}
 .mcard p{margin:0;font-size:15px;line-height:22px;color:#2b2f2c}
 .stat{background:#ffffff;border-radius:16px;padding:18px 18px 20px}
 .stat strong{display:block;font-family:'Outfit',sans-serif;font-weight:700;font-size:32px;line-height:36px;color:#00573c}
@@ -71,16 +73,16 @@ a{color:#00573c}a:hover{color:#004530}
 <section style="background: #f2f4f1; padding-top: 40px; padding-bottom: clamp(48px, 6vw, 88px);">
 <div class="wrap">
 
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: clamp(32px, 5vw, 64px);">
-<div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 24px; align-items: flex-start;">
-<h1 style="margin: 0; color: #00573c; font-weight: 700; font-size: clamp(34px, 4vw, 50px); line-height: 1.1;">100 jaar ervaring in België. Nu ook voor de Nederlandse handel.</h1>
+<div class="split" style="align-items: center;">
+<div class="d6" style="display: flex; flex-direction: column; gap: 24px; align-items: flex-start;">
+<h1 style="margin: 0; color: #00573c; font-weight: 700; font-size: clamp(40px, 4.6vw, 64px); line-height: 1.06;">100 jaar ervaring in België. Nu ook voor de Nederlandse handel.</h1>
 <p class="lead" style="max-width: 520px;">Een breed aanbod van siergrind en keramiek tot voorgemengde mortels uit één hand geleverd, met een logistiek netwerk dat al jaren draait.</p>
 <div class="btn-group" style="padding-top: 6px;">
 <a class="btn btn-primary" href="#h-contact">Ontvang jouw prijsvoorstel</a>
 <a class="btn btn-outline" href="#h-assortiment">Bekijk het assortiment</a>
 </div>
 </div>
-<div style="flex: 1 1 440px; min-width: 0; position: relative;">
+<div class="d6" style="position: relative;">
 <div style="aspect-ratio: 4 / 3; overflow: hidden; background: #d6dbd7;"><img class="img" src="assets/img/niel-drone.jpg" alt="Luchtfoto van de productiesite van Coeck in Niel aan de Rupel"></div>
 <div style="position: absolute; left: 20px; bottom: 20px; background: #ffffff; border-radius: 16px; padding: 12px 18px;">
 <strong style="display: block; font-family: 'Outfit', sans-serif; font-weight: 700; font-size: 26px; line-height: 30px; color: #00573c;">30+ hectare</strong>
@@ -122,7 +124,7 @@ a{color:#00573c}a:hover{color:#004530}
 <div style="padding-top: 24px; display: flex; flex-direction: column; gap: 20px;">
 
 <div style="display: flex; flex-direction: column; gap: 4px;">
-<h3 style="margin: 0; color: #00573c; font-weight: 700; font-size: 25px; line-height: 32px;">Verder in het Coeck-aanbod voor tuin en bestrating</h3>
+<h3 style="margin: 0; color: #00573c; font-weight: 700; font-size: 28px; line-height: 34px;">Verder in het Coeck-aanbod voor tuin en bestrating</h3>
 <p class="muted" style="margin: 0; font-size: 16px; line-height: 24px;">Combineer ze in dezelfde bestelling en levering.</p>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); gap: 12px;">
@@ -144,8 +146,8 @@ a{color:#00573c}a:hover{color:#004530}
 <section id="h-mortels" style="padding-bottom: clamp(64px, 8vw, 96px);">
 <div class="wrap">
 
-<div style="background: #f2f4f1; border-radius: 28px; padding: clamp(28px, 4vw, 56px); display: flex; flex-wrap: wrap; gap: 36px; align-items: center;">
-<div style="flex: 1.1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 24px;">
+<div style="background: #f2f4f1; border-radius: 28px; padding: clamp(28px, 4vw, 56px); align-items: center;" class="split">
+<div class="d7" style="display: flex; flex-direction: column; gap: 24px;">
 <div style="display: flex; flex-direction: column; gap: 12px;">
 <p class="label">Voorgemengde mortels</p>
 <h2 class="h2">Klaar voor gebruik, in dezelfde levering</h2>
@@ -158,7 +160,7 @@ a{color:#00573c}a:hover{color:#004530}
 <div class="mcard"><h3>Universeel</h3><p>Universele 4-in-1 mortel</p></div>
 </div>
 </div>
-<div style="flex: 1 1 360px; min-width: 0; background: #ffffff; aspect-ratio: 4 / 3.1; overflow: hidden;"><img class="img" src="assets/img/mortelzak.jpg" alt="Zak Coeck Betonmortel 102, 25 kg" style="object-fit: contain;"></div>
+<div class="d5" style="background: #ffffff; aspect-ratio: 4 / 3.1; overflow: hidden;"><img class="img" src="assets/img/mortelzak.jpg" alt="Zak Coeck Betonmortel 102, 25 kg" style="object-fit: contain;"></div>
 </div>
 </div>
 </section>
@@ -168,13 +170,13 @@ a{color:#00573c}a:hover{color:#004530}
 <div class="wrap">
 
 <div class="split" style="align-items: center;">
-<div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 18px; align-items: flex-start;">
+<div class="d6" style="display: flex; flex-direction: column; gap: 18px; align-items: flex-start;">
 <p class="label">Jouw aanspreekpunt</p>
 <h2 class="h2">Maak kennis met Kevin</h2>
 <p class="lead" style="max-width: 520px;">Kevin Strik is je vaste contactpersoon voor Coeck in Nederland. Met vragen over het assortiment, prijzen of leveringen kun je rechtstreeks bij hem terecht.</p>
 <a class="btn btn-primary" href="#h-contact">Neem contact op met Kevin</a>
 </div>
-<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 8px;">
+<div class="d6" style="display: flex; flex-direction: column; align-items: center; gap: 8px;">
 <p style="margin: 0; font-family: 'Outfit', sans-serif; font-weight: 600; font-size: 18px; color: #00573c; text-align: center;">Dit is Kevin, jouw aanspreekpunt in Nederland</p>
 <div style="width: 240px; height: 240px; border-radius: 999px; border: 2px solid #00573c; padding: 6px; box-sizing: border-box;"><div style="width: 100%; height: 100%; border-radius: 999px; background: #c3e4d4; display: flex; align-items: center; justify-content: center; color: #1d6b52; font-size: 14px;">[Foto Kevin]</div></div>
 </div>
@@ -187,13 +189,13 @@ a{color:#00573c}a:hover{color:#004530}
 <div class="wrap" style="display: flex; flex-direction: column; gap: 32px;">
 
 <div class="split">
-<div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 16px;">
+<div class="d6" style="display: flex; flex-direction: column; gap: 16px;">
 <p class="label">Over Coeck</p>
 <h2 class="h2">Nieuw in Nederland, niet nieuw in het vak</h2>
 <p style="margin: 0; font-size: 17px; line-height: 27px;">In 1929 begon aannemer Frans Coeck met het maken van betonstukken voor zijn eigen bouwplaatsen. Collega-aannemers wilden ze ook. Vandaag leidt de vierde generatie het familiebedrijf vanuit Niel, waar we produceren, opslaan en laden.</p>
 <p style="margin: 0; font-size: 17px; line-height: 27px;">In België en Frankrijk verkopen bouwhandels en professionele afnemers onze producten al jaren. Nu bouwen we hetzelfde netwerk op in Nederland, met handelaars die hun voorraad slim willen inzetten.</p>
 </div>
-<div style="flex: 1 1 400px; min-width: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; align-content: start;">
+<div class="d6" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; align-content: start;">
 <div class="stat"><strong>1929</strong><span>opgericht in Schelle</span></div>
 <div class="stat"><strong>4</strong><span>generaties familiebedrijf</span></div>
 <div class="stat"><strong>857</strong><span>verdelers in België</span></div>
@@ -209,7 +211,7 @@ a{color:#00573c}a:hover{color:#004530}
 <div class="wrap">
 
 <div class="split">
-<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 22px;">
+<div class="d5" style="display: flex; flex-direction: column; gap: 22px;">
 <h2 class="h2" style="color: #ffffff;">Benieuwd naar meer info of een prijsaanvraag?</h2>
 <p class="lead" style="color: #e5f4ec;">Laat hier je gegevens achter en Kevin neemt contact met je op.</p>
 <div style="display: flex; gap: 16px; align-items: center; background: #1d6b52; border-radius: 20px; padding: 18px; max-width: 440px;">
@@ -221,7 +223,7 @@ a{color:#00573c}a:hover{color:#004530}
 </div>
 </div>
 </div>
-<form style="flex: 1 1 520px; min-width: 0; background: #ffffff; color: #2b2f2c; border-radius: 20px; padding: clamp(24px, 3vw, 36px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 16px 20px; box-sizing: border-box;">
+<form class="d7" style="background: #ffffff; color: #2b2f2c; border-radius: 20px; padding: clamp(24px, 3vw, 36px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 16px 20px; box-sizing: border-box;">
 <label class="field"><span>Voornaam <span class="req" aria-hidden="true">*</span></span><input type="text" name="firstname" autocomplete="given-name" required=""></label>
 <label class="field"><span>Achternaam <span class="req" aria-hidden="true">*</span></span><input type="text" name="lastname" autocomplete="family-name" required=""></label>
 <label class="field"><span>Bedrijfsnaam <span class="req" aria-hidden="true">*</span></span><input type="text" name="company" autocomplete="organization" required=""></label>

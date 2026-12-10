@@ -11,11 +11,10 @@
 body{margin:0;background:#ffffff}
 h1,h2,h3,h4{font-family:'Outfit','Helvetica Neue',Arial,sans-serif}
 a{color:#00573c}a:hover{color:#004530}
-.wrap{max-width:1120px;margin:0 auto;padding-left:24px;padding-right:24px;box-sizing:border-box}
 .img{display:block;width:100%;height:100%;object-fit:cover}
 .ph{display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;box-sizing:border-box;background:#d6dbd7;color:#494e4b;font-size:14px;line-height:20px}
 .label{font-weight:700;font-size:13px;line-height:20px;letter-spacing:1px;text-transform:uppercase;margin:0;color:#00573c}
-.h2{margin:0;color:#00573c;font-weight:700;font-size:clamp(28px,3vw,35px);line-height:1.15}
+.h2{margin:0;color:#00573c;font-weight:700;font-size:clamp(32px,3.2vw,44px);line-height:1.12}
 .lead{margin:0;font-size:18px;line-height:28px;color:#2b2f2c}
 .muted{color:#5a605c}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 26px;border-radius:999px;font-family:inherit;font-weight:700;font-size:15px;text-decoration:none;box-sizing:border-box;border:2px solid #00573c;cursor:pointer;white-space:nowrap}
@@ -24,7 +23,10 @@ a{color:#00573c}a:hover{color:#004530}
 .nav{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
 .navlink{color:#2b2f2c;text-decoration:none;font-size:15px;padding:12px 0}
 .navlink:hover{color:#00573c}
-.split{display:flex;flex-wrap:wrap;gap:clamp(32px,5vw,72px)}
+.wrap{max-width:1120px;margin:0 auto;padding-left:16px;padding-right:16px;box-sizing:border-box}
+.split{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:16px;row-gap:32px}
+.split>*{grid-column:1/-1;min-width:0}
+@media (min-width:1280px){.wrap{padding-left:32px;padding-right:32px}.split{grid-template-columns:repeat(12,minmax(0,1fr));column-gap:32px}.d4{grid-column:span 4}.d5{grid-column:span 5}.d6{grid-column:span 6}.d7{grid-column:span 7}.d8{grid-column:span 8}}
 .check{display:flex;gap:12px;align-items:flex-start;color:#2b2f2c;font-size:17px;line-height:26px}
 .check svg{flex:0 0 20px;margin-top:3px}
 .field{display:flex;flex-direction:column;gap:6px;font-size:14px;line-height:20px;font-weight:700;color:#00573c}
@@ -41,7 +43,7 @@ a{color:#00573c}a:hover{color:#004530}
 .step{display:flex;flex-direction:column;gap:12px;background:#f2f4f1;border-radius:16px;padding:24px}
 .step .n{width:40px;height:40px;border-radius:999px;background:#00573c;color:#ffffff;display:flex;align-items:center;justify-content:center;font-family:'Outfit',sans-serif;font-weight:700;font-size:17px}
 .tile{position:relative;overflow:hidden;border-radius:0;aspect-ratio:3 / 4;background:#d6dbd7;display:block;text-decoration:none}
-.tile-bar{position:absolute;left:0;right:0;bottom:0;padding:14px 16px;background:#00573c;color:#ffffff;font-family:'Outfit',sans-serif;font-weight:600;font-size:18px;line-height:22px}
+.tile-bar{position:absolute;left:0;right:0;bottom:0;padding:14px 16px;background:#00573c;color:#ffffff;font-family:'Outfit',sans-serif;font-weight:600;font-size:20px;line-height:24px}
 .chipf{display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border-radius:12px;background:#f2f4f1;font-weight:500;font-size:15px;color:#2b2f2c}
 .contact{display:flex;gap:16px;align-items:center;background:#ffffff;border-radius:16px;padding:16px 20px;max-width:440px;box-sizing:border-box}
 .avatar{flex:0 0 64px;height:64px;border-radius:999px;border:2px solid #00573c;background:#c3e4d4;box-sizing:border-box}
@@ -68,10 +70,10 @@ a{color:#00573c}a:hover{color:#004530}
 
 <!-- 2. Rich Text (intro + aanspreekpunt) + Form -->
 <section id="s-form" style="background: #f2f4f1; padding-top: clamp(48px, 6vw, 88px); padding-bottom: clamp(64px, 8vw, 112px);">
-<div class="wrap" style="display: flex; flex-wrap: wrap; gap: clamp(32px, 5vw, 72px); align-items: flex-start;">
-<div style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 26px; position: sticky; top: 32px;">
+<div class="wrap split" style="align-items: start;">
+<div class="d5" style="display: flex; flex-direction: column; gap: 26px; position: sticky; top: 32px;">
 <p class="label">Gratis stalen</p>
-<h1 style="margin: 0; color: #00573c; font-family: 'Outfit', sans-serif; font-weight: 700; font-size: clamp(36px, 4.4vw, 56px); line-height: 1.08;">Kleur en structuur beoordeel je in het echt</h1>
+<h1 style="margin: 0; color: #00573c; font-family: 'Outfit', sans-serif; font-weight: 700; font-size: clamp(40px, 4.6vw, 64px); line-height: 1.06;">Kleur en structuur beoordeel je in het echt</h1>
 <p class="lead" style="max-width: 500px;">Handelaar in bouw- of tuinmaterialen? Siergrind en keramiek ogen op een scherm anders dan in de tuin. Vraag stalen aan en kies met het echte materiaal in de hand.</p>
 <div style="display: flex; flex-direction: column; gap: 10px;">
 <div class="check"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#00573c" stroke-width="2.4"><path d="M5 12l5 5 9-10"></path></svg>Siergrind, keramiek en grindmatten</div>
@@ -98,9 +100,9 @@ a{color:#00573c}a:hover{color:#004530}
 </div>
 </div>
 
-<form style="flex: 1 1 520px; min-width: 0; background: #ffffff; border-radius: 20px; box-shadow: 0 10px 30px rgba(0, 87, 60, 0.1); padding: clamp(24px, 3vw, 40px); display: flex; flex-direction: column; gap: 28px; box-sizing: border-box;">
+<form class="d7" style="background: #ffffff; border-radius: 20px; box-shadow: 0 10px 30px rgba(0, 87, 60, 0.1); padding: clamp(24px, 3vw, 40px); display: flex; flex-direction: column; gap: 28px; box-sizing: border-box;">
 <div style="display: flex; flex-direction: column; gap: 6px;">
-<h2 style="margin: 0; color: #00573c; font-weight: 700; font-size: 25px; line-height: 32px;">Vraag je stalen aan</h2>
+<h2 style="margin: 0; color: #00573c; font-weight: 700; font-size: 28px; line-height: 34px;">Vraag je stalen aan</h2>
 <p class="muted" style="margin: 0; font-size: 15px; line-height: 22px;">Velden met <span class="req">*</span> zijn verplicht. We nemen contact op om je keuze af te stemmen.</p>
 </div>
 <fieldset class="fs">
@@ -154,12 +156,12 @@ a{color:#00573c}a:hover{color:#004530}
 <!-- 4. Card Grid: assortiment -->
 <section id="s-assortiment" style="background: #f2f4f1; padding-top: clamp(64px, 8vw, 112px); padding-bottom: clamp(64px, 8vw, 112px);">
 <div class="wrap" style="display: flex; flex-direction: column; gap: 40px;">
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px;">
+<div style="display: flex; flex-direction: column; gap: 12px;">
 <div style="display: flex; flex-direction: column; gap: 12px;">
 <p class="label">Assortiment</p>
 <h2 class="h2">Jouw klanten, jouw materiaal</h2>
 </div>
-<p class="muted" style="margin: 0; max-width: 420px; font-size: 16px; line-height: 24px;">Een greep uit het gamma waarvan we stalen sturen:</p>
+<p class="muted" style="margin: 0; max-width: 760px; font-size: 16px; line-height: 24px;">Een greep uit het gamma waarvan we stalen sturen:</p>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr)); gap: 12px;">
 <a class="tile" href="#"><img class="img" src="assets/img/siergrind.jpg" alt="Witte siergrind langs een border" style="position: absolute; inset: 0;"><div class="tile-bar">Siergrind</div></a>
@@ -178,12 +180,12 @@ a{color:#00573c}a:hover{color:#004530}
 <!-- 5. Featured List, tekst naast beeld (tekst scrolt mee) -->
 <section style="padding-top: clamp(64px, 8vw, 112px); padding-bottom: clamp(64px, 8vw, 112px);">
 <div class="wrap split">
-<div style="flex: 3 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 12px;">
+<div class="d7" style="display: flex; flex-direction: column; gap: 12px;">
 <div style="aspect-ratio: 16 / 10; overflow: hidden;"><img class="img" src="assets/img/oprit.jpg" alt="Oprit in grijze betonklinkers voor een bakstenen woning"></div>
 <div style="aspect-ratio: 4 / 5; overflow: hidden; border-radius: 0;"><img class="img" src="assets/img/klinkers-grind.jpg" alt="Klinkers met een strook siergrind naast een border"></div>
 <div style="aspect-ratio: 16 / 10; overflow: hidden;"><img class="img" src="assets/img/tegels-grind.jpg" alt="Betontegels in siergrind naast een lijngoot"></div>
 </div>
-<div style="flex: 2 1 360px; min-width: 0;">
+<div class="d5">
 <div style="position: sticky; top: 48px; display: flex; flex-direction: column; gap: 24px; padding-bottom: 24px;">
 <p class="label">Realisaties</p>
 <h2 class="h2">Van staal naar tuin</h2>
@@ -198,8 +200,8 @@ a{color:#00573c}a:hover{color:#004530}
 <section style="padding-bottom: clamp(64px, 8vw, 112px);">
 <div class="wrap">
 <div class="split" style="background: #00573c; border-radius: 28px; padding: clamp(32px, 5vw, 64px); align-items: center;">
-<div style="flex: 1 1 320px; min-width: 0;"><h2 class="h2" style="color: #ffffff;">Klaar om te kiezen?</h2></div>
-<div style="flex: 2 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 24px;">
+<div class="d4"><h2 class="h2" style="color: #ffffff;">Klaar om te kiezen?</h2></div>
+<div class="d8" style="display: flex; flex-direction: column; gap: 24px;">
 <p class="lead" style="color: #e5f4ec; max-width: 560px;">Vraag je stalen aan en toon je klanten het echte materiaal.</p>
 <div class="btn-group">
 <a class="btn" href="#s-form" style="background: #ffffff; border-color: #ffffff; color: #00573c;">Vraag stalen aan</a>
